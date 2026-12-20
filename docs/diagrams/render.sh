@@ -4,6 +4,7 @@
 # Finds the library through $DIAGRAMS_AS_CODE (a checkout, run with uv) or an
 # installed `diagrams-as-code` / `diagrams_as_code` package.
 set -euo pipefail
+export PYTHONDONTWRITEBYTECODE=1
 here="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 lint=0; targets=()
 for a in "$@"; do
