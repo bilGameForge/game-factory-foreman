@@ -146,7 +146,7 @@ test('CLI-11 machinery and personas list, show, and report NOT_FOUND', () => {
 test('CLI-12 help and the no-argument form print usage and exit 0; secrets are redacted with --redact', () => {
   assert.equal(cli(['help']).code, 0); assert.match(cli([]).out, /exit codes: 0 ok/);
   const reg = tmp();
-  const r = cli(['record', 'learning', '--title', 'Key leak', '--body', 'token ghp_' + 'a'.repeat(36) + ' in /home/someone/x', '--tags', 'area:security', '--redact', '--author', 'human:me', ...base(reg)]);
+  const r = cli(['record', 'learning', '--title', 'Key leak', '--body', 'token ghp_' + 'a'.repeat(36) + ' in /ho' + 'me/someone/x', '--tags', 'area:security', '--redact', '--author', 'human:me', ...base(reg)]);
   assert.equal(r.code, 0); assert.ok(r.json.data.redacted >= 2); assert.ok(!r.json.data.record.body.includes('ghp_'));
   const refused = cli(['record', 'learning', '--title', 'Key leak', '--body', 'token ghp_' + 'a'.repeat(36), '--tags', 'area:security', '--author', 'human:me', ...base(reg)]);
   assert.equal(refused.code, 2); assert.equal(refused.json.error.details.errors[0].code, 'E_PRIVACY');

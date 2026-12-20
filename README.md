@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/assets/logo.svg" alt="Game Factory Foreman" width="900"></p>
+
 # game-factory-foreman
 
 The shop-floor supervisor of the game factory: **personas** that know how to run it, a **catalog of the machinery** (repos, tools, services, games) they operate, and a **central register** where operations, pitfalls, learnings, improvements, decisions and incidents are recorded for analysis by the people and agents who run the factory and by management.
@@ -6,9 +8,13 @@ Records are FLX (`flx/1`) `flx.record` documents, the same data format the pipel
 
 Status: 0.1.0, skeleton. The specification is complete ([`SPEC/`](SPEC/README.md)); the register, LEARNINGS ingester, report and CLI work and are tested. HTTP and MCP surfaces, Plane projection and the visualizer overlay are specified but not built (roadmap P4).
 
-## Quick start
+![Personas, handoffs and the register](docs/diagrams/personas/03_persona_handoffs.png)
 
-Node 20 or newer, no dependencies.
+*Six personas read and write one append-only register. The full set of figures is in the [diagram gallery](docs/diagrams/README.md).*
+
+## Getting Started
+
+Node 20 or newer, no dependencies. Step-by-step with expected output: [docs/GETTING_STARTED.md](docs/GETTING_STARTED.md).
 
 ```bash
 npm run verify                          # repository checks + all tests
@@ -30,6 +36,19 @@ foreman ingest learnings ../game-factory/docs/LEARNINGS*.md --dry-run --repo bso
 ```
 
 Every command takes `--json` and returns `{ok, data, error, next}`; exit codes are 0 ok, 1 failed, 2 bad input, 3 not found, 4 conflict ([SPEC/08](SPEC/08-interfaces.md)).
+
+## Documentation
+
+| Read this | For |
+|---|---|
+| [docs/GETTING_STARTED.md](docs/GETTING_STARTED.md) | prerequisites, install, verify, first record |
+| [docs/purpose.md](docs/purpose.md) | the problem, tenets, non-goals, trust boundaries |
+| [docs/architecture.md](docs/architecture.md) | layers, data formats, decisions, every system diagram |
+| [docs/running.md](docs/running.md) | CLI reference, environment, exit codes, JSON envelope |
+| [docs/how-to.md](docs/how-to.md) | copy-paste recipes with real output |
+| [docs/usermanual/](docs/usermanual/README.md) | the user manual, seven chapters |
+| [docs/diagrams/](docs/diagrams/README.md) | gallery of every figure |
+| [SPEC/](SPEC/README.md) | the full specification and decision records |
 
 ## What is here
 
@@ -58,6 +77,8 @@ Every command takes `--json` and returns `{ok, data, error, next}`; exit codes a
 - **Reports are pure functions** of the register and an explicit clock (K1 to K8 and M9 to M16, defined in [SPEC/06](SPEC/06-analyses-and-reports.md)).
 
 ## Relationship to the other repositories
+
+Part of the game factory family: [game-factory](https://github.com/bsommers/game-factory) (orchestrator), [game-factory-lines](https://github.com/bsommers/game-factory-lines) (FLX format), [game-factory-gateway](https://github.com/bsommers/game-factory-gateway) (mesh router) and [game-factory-handbook](https://github.com/bsommers/game-factory-handbook) (the handbook for all of them).
 
 `game-factory-lines` owns the FLX format and the `gm` mechanics pack; this repository owns the `fm` pack. `game-factory` is the orchestrator whose skills would call the foreman. Proposals for each are in [SPEC/09](SPEC/09-integration.md); nothing here edits another repository.
 

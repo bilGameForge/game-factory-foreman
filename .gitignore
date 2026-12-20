@@ -9,3 +9,5 @@ register/sources.local.json
 .foreman/
 out/
 coverage/
+__pycache__/
+*.pyc

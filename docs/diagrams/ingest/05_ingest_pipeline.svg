@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2400 368" width="3600" height="552">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#00E5A3"/>
+    </marker>
+    <marker id="arrow-tail" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#00E5A3"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#181B20"/>
+  <g id="group_2">
+    <rect x="367.29" y="80" width="1050" height="161" rx="8" fill="#22262E" stroke="#363C48" stroke-width="1.5" />
+    <text x="383.29" y="104" fill="#00E5A3" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" text-anchor="start">Parse (learnings/1)</text>
+  </g>
+  <path d="M 220 160.5 L 306.15 160.5 L 306.15 178 L 392.29 178" fill="none" stroke="#00E5A3" stroke-width="2" marker-end="url(#arrow)" />
+  <path d="M 582.29 178 L 662.29 178" fill="none" stroke="#00E5A3" stroke-width="2" marker-end="url(#arrow)" />
+  <path d="M 852.29 178 L 932.29 178" fill="none" stroke="#00E5A3" stroke-width="2" marker-end="url(#arrow)" />
+  <path d="M 1122.29 178 L 1202.29 178" fill="none" stroke="#00E5A3" stroke-width="2" marker-end="url(#arrow)" />
+  <path d="M 1392.29 178 L 1478.44 178 L 1478.44 160.5 L 1564.58 160.5" fill="none" stroke="#00E5A3" stroke-width="2" marker-end="url(#arrow)" />
+  <path d="M 1724.58 160.5 L 1871.87 160.5" fill="none" stroke="#00E5A3" stroke-width="2" marker-end="url(#arrow)" />
+  <path d="M 2021.87 160.5 L 2169.16 160.5" fill="none" stroke="#00E5A3" stroke-width="2" marker-end="url(#arrow)" />
+  <g class="badge">
+  <rect x="869.28" y="169" width="46.01" height="18" rx="9" fill="#2B313B" />
+  <text x="892.29" y="181.44" fill="#F0F3F6" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">entries</text>
+</g>
+  <g class="badge">
+  <rect x="1457.93" y="160.25" width="41.01" height="18" rx="9" fill="#2B313B" />
+  <text x="1478.44" y="172.69" fill="#F0F3F6" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">drafts</text>
+</g>
+  <g class="badge">
+  <rect x="2033.87" y="151.5" width="123.29" height="18" rx="9" fill="#2B313B" />
+  <text x="2095.52" y="163.94" fill="#F0F3F6" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" text-anchor="middle">proposed, needsReview</text>
+</g>
+  <g id="src">
+    <rect x="60" y="130.5" width="160" height="60" rx="6" fill="#2B313B" stroke="#00E5A3" stroke-width="2" />
+    <g class="icon icon-document" transform="translate(128.6, 133.7) scale(0.95)">
+  <path d="M 14 2 H 6 A 2 2 0 0 0 4 4 V 20 A 2 2 0 0 0 6 22 H 18 A 2 2 0 0 0 20 20 V 8 Z" fill="none" stroke="#00E5A3" stroke-width="2" stroke-linejoin="round"/>
+  <polyline points="14,2 14,8 20,8" fill="none" stroke="#00E5A3" stroke-width="2"/>
+  <line x1="8" y1="13" x2="16" y2="13" stroke="#00E5A3" stroke-width="2" stroke-linecap="round"/>
+  <line x1="8" y1="17" x2="14" y2="17" stroke="#00E5A3" stroke-width="2" stroke-linecap="round"/>
+</g>
+    <text x="140" y="169.83" text-anchor="middle" fill="#F0F3F6" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="140" dy="0">LEARNINGS*.md</tspan> <tspan x="140" dy="14.4">one or more files</tspan></text>
+  </g>
+  <g id="norm">
+    <rect x="392.29" y="140" width="190" height="76" rx="6" fill="#2B313B" stroke="#00E5A3" stroke-width="2" />
+    <g class="icon icon-workflow" transform="translate(475.29, 143.4) scale(1)">
+  <rect x="3" y="3" width="6" height="6" rx="1" fill="none" stroke="#00E5A3" stroke-width="2"/>
+  <rect x="15" y="3" width="6" height="6" rx="1" fill="none" stroke="#00E5A3" stroke-width="2"/>
+  <rect x="9" y="15" width="6" height="6" rx="1" fill="none" stroke="#00E5A3" stroke-width="2"/>
+  <path d="M 6 9 V 12 H 12 V 15 M 18 9 V 12 H 12" fill="none" stroke="#00E5A3" stroke-width="2"/>
+</g>
+    <text x="487.29" y="180.73" text-anchor="middle" fill="#F0F3F6" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="487.29" dy="0">Normalize</tspan> <tspan x="487.29" dy="14.4">BOM, CRLF, comments,</tspan> <tspan x="487.29" dy="14.4">front matter, fences</tspan></text>
+  </g>
+  <g id="struct">
+    <rect x="662.29" y="140" width="190" height="76" rx="6" fill="#2B313B" stroke="#00E5A3" stroke-width="2" />
+    <g class="icon icon-org_chart" transform="translate(745.29, 143.4) scale(1)">
+  <rect x="9" y="3" width="6" height="5" rx="1" fill="none" stroke="#00E5A3" stroke-width="2"/>
+  <rect x="3" y="16" width="7" height="5" rx="1" fill="none" stroke="#00E5A3" stroke-width="2"/>
+  <rect x="14" y="16" width="7" height="5" rx="1" fill="none" stroke="#00E5A3" stroke-width="2"/>
+  <path d="M 12 8 V 12 M 6.5 16 V 12 H 17.5 V 16" fill="none" stroke="#00E5A3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+    <text x="757.29" y="180.73" text-anchor="middle" fill="#F0F3F6" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="757.29" dy="0">Structure</tspan> <tspan x="757.29" dy="14.4">headings, bullets,</tspan> <tspan x="757.29" dy="14.4">Form A / B / P</tspan></text>
+  </g>
+  <g id="cls">
+    <rect x="932.29" y="140" width="190" height="76" rx="6" fill="#2B313B" stroke="#00E5A3" stroke-width="2" />
+    <g class="icon icon-decision" transform="translate(1015.29, 149.4) scale(1)">
+  <path d="M 12 2 L 21 12 L 12 22 L 3 12 Z" fill="none" stroke="#00E5A3" stroke-width="2" stroke-linejoin="round"/>
+  <line x1="12" y1="8" x2="12" y2="13" stroke="#00E5A3" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="12" cy="16" r="1" fill="#00E5A3"/>
+</g>
+    <text x="1027.29" y="187.67" text-anchor="middle" fill="#F0F3F6" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500"><tspan x="1027.29" dy="0">Classify</tspan> <tspan x="1027.29" dy="15.6">score &gt;= 2 is Pitfall</tspan></text>
+  </g>
+  <g id="tag">
+    <rect x="1202.29" y="140" width="190" height="76" rx="6" fill="#2B313B" stroke="#00E5A3" stroke-width="2" />
+    <g class="icon icon-analytics" transform="translate(1285.29, 149.4) scale(1)">
+  <line x1="4" y1="20" x2="20" y2="20" stroke="#00E5A3" stroke-width="2" stroke-linecap="round"/>
+  <line x1="4" y1="4" x2="4" y2="20" stroke="#00E5A3" stroke-width="2" stroke-linecap="round"/>
+  <rect x="7" y="12" width="3" height="8" rx="0.5" fill="none" stroke="#00E5A3" stroke-width="2"/>
+  <rect x="12" y="8" width="3" height="12" rx="0.5" fill="none" stroke="#00E5A3" stroke-width="2"/>
+  <rect x="17" y="4" width="3" height="16" rx="0.5" fill="none" stroke="#00E5A3" stroke-width="2"/>
+</g>
+    <text x="1297.29" y="187.67" text-anchor="middle" fill="#F0F3F6" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500"><tspan x="1297.29" dy="0">Tag</tspan> <tspan x="1297.29" dy="15.6">area, stack, severity</tspan></text>
+  </g>
+  <g id="red">
+    <rect x="1564.58" y="130.5" width="160" height="60" rx="6" fill="#2B313B" stroke="#00E5A3" stroke-width="2" />
+    <g class="icon icon-shield" transform="translate(1633.18, 133.7) scale(0.95)">
+  <path d="M 12 2 L 20 6 V 12 C 20 17 12 22 12 22 C 12 22 4 17 4 12 V 6 Z" fill="none" stroke="#00E5A3" stroke-width="2" stroke-linejoin="round"/>
+  <polyline points="9,12 11,14 15,10" fill="none" stroke="#00E5A3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+    <text x="1644.58" y="169.83" text-anchor="middle" fill="#F0F3F6" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="1644.58" dy="0">Redact</tspan> <tspan x="1644.58" dy="14.4">secrets, paths, hosts</tspan></text>
+  </g>
+  <g id="dedup">
+    <rect x="1871.87" y="130.5" width="150" height="60" rx="6" fill="#2B313B" stroke="#00E5A3" stroke-width="2" />
+    <g class="icon icon-gate" transform="translate(1935.47, 133.7) scale(0.95)">
+  <path d="M 4 21 V 4 H 20 V 21" fill="none" stroke="#00E5A3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="9.3" y1="4" x2="9.3" y2="19" stroke="#00E5A3" stroke-width="2" stroke-linecap="round"/>
+  <line x1="14.7" y1="4" x2="14.7" y2="19" stroke="#00E5A3" stroke-width="2" stroke-linecap="round"/>
+  <line x1="4" y1="11" x2="20" y2="11" stroke="#00E5A3" stroke-width="2" stroke-linecap="round"/>
+</g>
+    <text x="1946.87" y="169.83" text-anchor="middle" fill="#F0F3F6" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500"><tspan x="1946.87" dy="0">Dedup</tspan> <tspan x="1946.87" dy="14.4">provenance key</tspan></text>
+  </g>
+  <g id="out">
+    <path d="M 2169.16 132.5 L 2169.16 188.5 A 85 12 0 0 0 2339.16 188.5 L 2339.16 132.5 A 85 12 0 0 1 2169.16 132.5 Z" fill="#2B313B" stroke="#00E5A3" stroke-width="2"/>
+<path d="M 2169.16 151.17 A 85 12 0 0 0 2339.16 151.17" fill="none" stroke="#00E5A3" stroke-width="2"/>
+<path d="M 2169.16 169.83 A 85 12 0 0 0 2339.16 169.83" fill="none" stroke="#00E5A3" stroke-width="2"/>
+<ellipse cx="2254.16" cy="132.5" rx="85" ry="12" fill="#2B313B" stroke="#00E5A3" stroke-width="2"/>
+    <rect class="label-plate" x="2201.2" y="150.9" width="105.92" height="37.2" rx="3" fill="#2B313B" />
+    <text x="2254.16" y="166.17" text-anchor="middle" fill="#F0F3F6" font-family="Inter, 'DejaVu Sans', 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500"><tspan x="2254.16" dy="0">register/records/</tspan> <tspan x="2254.16" dy="15.6">ingest.jsonl</tspan></text>
+  </g>
+  <g id="caption_10">
+    <text x="916.5" y="283.53" xml:space="preserve" fill="#F0F3F6" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" font-weight="700" textLength="63.34" lengthAdjust="spacingAndGlyphs">Figure 5:</text>
+    <text x="979.84" y="283.53" xml:space="preserve" fill="#F0F3F6" font-family="'STIX Two Text', 'Times New Roman', Times, 'Liberation Serif', serif" font-size="15" textLength="502.81" lengthAdjust="spacingAndGlyphs"> drafts are proposed and flagged for human review; re-running adds nothing</text>
+  </g>
+</svg>

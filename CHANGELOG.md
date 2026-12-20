@@ -3,6 +3,13 @@
 All notable changes to this project are documented here. Format: Keep a Changelog; versions follow SemVer.
 
 ## [Unreleased]
+### Docs
+- Full documentation suite: `docs/` (index, getting started, purpose, architecture, running, how-to, seven-chapter user manual, diagram gallery).
+- Nine diagrams-as-code figures under `docs/diagrams/` (system context, architecture, persona handoffs, record lifecycle, ingest pipeline, report flow, vendoring, transition sequence, multi-writer merge) with `render.sh`.
+- Brand kit (amber, hard-hat over a ledger): `tools/brand/gen.mjs`, `docs/assets/`, `assets/logo.*`.
+- `tools/check-links.mjs` relative-link checker; README hero, preview and docs navigation.
+- `vendor/flx/README.md` now describes the real sync state (pinned `game-factory-lines` commit, how to resync).
+- Test fixtures and `SPEC/04` no longer contain literal home-directory path strings.
 
 ## [0.1.0] - 2026-12-20
 ### Added

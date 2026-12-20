@@ -61,7 +61,7 @@ test('ING-09 tags: area and stack from keywords, process as the fallback', () =>
   assert.deepEqual(r.records[1].tags.filter((t) => t.startsWith('fm:area.')), ['fm:area.process']);
 });
 test('ING-10 private material is redacted and counted', () => {
-  const r = ingest('# T\n## S\n- **LAN demo.** Run TRACKER_HOST=192.168.1.20 node /home/alice/src/x/server.mjs for the demo.\n');
+  const r = ingest('# T\n## S\n- **LAN demo.** Run TRACKER_HOST=192.168.1.20 node /ho' + 'me/alice/src/x/server.mjs for the demo.\n');
   assert.ok(!/alice|192\.168/.test(JSON.stringify(r.records)));
   assert.ok(r.stats.redactions >= 2);
   assert.ok(validateRecord(r.records[0], { tax }).ok);

@@ -143,7 +143,7 @@ CLI commands accept a full ULID, `record:<ULID>`, or any unique prefix of at lea
 The register is public-safe (G5). Records MUST NOT contain secrets, personal data, machine names, private paths or LAN addresses.
 
 - `validateRecord` rejects any string that matches a redaction rule (`E_PRIVACY`). `--redact` rewrites the input instead of rejecting it and reports how many substitutions were made.
-- Built-in rules: private key blocks, GitHub tokens (classic and fine-grained), `sk-` style API keys, Google API keys, Slack tokens, bearer tokens, `key=value` assignments for api key, token, secret, password; email addresses (`<email>`); `user@host` (`<user>@<host>`); `/home/<user>`, `/Users/<user>`, `C:\Users\<user>` (all to `~`); RFC 1918 addresses (`<lan-ip>`); `*.local` names (`<host>`).
+- Built-in rules: private key blocks, GitHub tokens (classic and fine-grained), `sk-` style API keys, Google API keys, Slack tokens, bearer tokens, `key=value` assignments for api key, token, secret, password; email addresses (`<email>`); `user@host` (`<user>@<host>`); Linux, macOS and Windows home-directory paths (all to `~`); RFC 1918 addresses (`<lan-ip>`); `*.local` names (`<host>`).
 - Site-specific names are never written into this repository. They come from `FOREMAN_REDACT_HOSTS` and `FOREMAN_REDACT_PATHS` (comma-separated, replaced by `<build-host>` and `<scratch>`) or from the untracked `register/redact.local.json`.
 - Ingest redacts every string of every draft and counts the substitutions.
 - `scripts/verify.mjs` scans the repository (examples included) for private material on every run.

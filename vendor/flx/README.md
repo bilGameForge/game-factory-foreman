@@ -2,7 +2,9 @@
 
 A copy of the FLX schemas and validator owned by `game-factory-lines`, so this repository can validate `flx.record` documents without that repository being present.
 
-**Status: not synced yet.** Until it is, the foreman uses its own record-shape check (`validateRecord` in `src/register.mjs`), which mirrors `schemas/flx.record.v1.json` and is cross-checked against the real schema by test FLX-01 whenever `../game-factory-lines` exists. Syncing is roadmap item P1 ([`SPEC/11-roadmap.md`](../../SPEC/11-roadmap.md)).
+**Status: synced.** `MANIFEST.json` pins the source commit `f40eb36056d62af8e0c3f0134cd18afac4941770` of `game-factory-lines` and a SHA-256 for each of the 14 copied files. The foreman still validates records with its own shape check (`validateRecord` in `src/register.mjs`), which mirrors `schemas/flx.record.v1.json` and is cross-checked against the real schema in the sibling `game-factory-lines` checkout by test FLX-01 (skipped when it is absent). Swapping in the vendored validator is roadmap item P1 ([`SPEC/11-roadmap.md`](../../SPEC/11-roadmap.md)).
+
+To resync after `game-factory-lines` changes: pull the sibling checkout, run `node scripts/sync-flx.mjs` (rewrites the files and `MANIFEST.json` with the new commit), then `node scripts/sync-flx.mjs --check --strict` and `npm run verify`, and commit the result.
 
 ```bash
 node scripts/sync-flx.mjs                 # copy from ../game-factory-lines and write MANIFEST.json

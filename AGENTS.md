@@ -25,6 +25,12 @@ Run `npm run verify` before every commit; it must pass. Tests need no network. P
 8. **Generated files** (`personas/*.md`, `machinery/README.md`) are produced by `npm run render`; edit the JSON, not the output.
 9. **Persona authority** exists in two places (`AUTHORITY` in `src/lifecycle.mjs` and each persona JSON). Change both, plus `SPEC/02-personas.md`.
 
+## Docs, diagrams and brand
+
+- Docs: `README.md`, `docs/*.md`, `docs/usermanual/`. Paste only real command output; relative links only; no absolute machine paths or host names (`npm run verify` scans). Check links: `node tools/check-links.mjs`.
+- Diagrams: `docs/diagrams/<area>/NN_name.py` (diagrams-as-code, theme `cyber_slate`), SVG and PNG beside each. Regenerate with `DIAGRAMS_AS_CODE=<checkout of diagrams-as-code> docs/diagrams/render.sh`; lint with `docs/diagrams/render.sh --lint` (must report zero findings). Gallery: `docs/diagrams/README.md`.
+- Brand: `node tools/brand/gen.mjs` writes `docs/assets/{logo,icon,social}`, `assets/logo` and `docs/assets/icons/`; PNGs need `inkscape` (`--no-png` skips them).
+
 ## Adding things
 
 - A record type or status rule: `src/lifecycle.mjs`, `src/register.mjs` (`validateRecord`), `SPEC/04-register.md`, tests REC/LIF.

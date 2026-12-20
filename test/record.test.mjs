@@ -89,7 +89,7 @@ test('ULID-01 format, ordering and monotonicity within a millisecond', () => {
 });
 
 test('PRV-01 redaction removes home paths, LAN IPs, emails, ssh targets, tokens', () => {
-  const src = 'see /home/alice/src/x and /Users/bob/y on 192.168.1.20 or 10.0.0.x, mail a.b@example.com, ssh carol@buildbox-7, token=abcd1234efgh5678, ghp_' + 'a'.repeat(30);
+  const src = 'see /ho' + 'me/alice/src/x and /Users/bob/y on 192.168.1.20 or 10.0.0.x, mail a.b@example.com, ssh carol@buildbox-7, token=abcd1234efgh5678, ghp_' + 'a'.repeat(30);
   const r = redact(src);
   assert.ok(!/alice|bob|192\.168|example\.com|carol|abcd1234|ghp_a/.test(r.text), r.text);
   assert.ok(r.text.includes('~/src/x') && r.text.includes('<lan-ip>') && r.text.includes('<email>') && r.text.includes('<secret>'));
@@ -98,12 +98,12 @@ test('PRV-01 redaction removes home paths, LAN IPs, emails, ssh targets, tokens'
 test('PRV-02 redaction is idempotent and leaves ordinary text and git@github.com alone', () => {
   const once = redact('clone git@github.com:o/r.git then run `npm test` in ~/src/fun').text;
   assert.equal(once, 'clone git@github.com:o/r.git then run `npm test` in ~/src/fun');
-  const a = redact('/home/alice/a 192.168.0.4').text;
+  const a = redact('/ho' + 'me/alice/a 192.168.0.4').text;
   assert.equal(redact(a).text, a);
   assert.equal(redact(a).count, 0);
 });
 test('PRV-03 validation rejects private material unless redacted', () => {
-  const rec = { ...base(), body: 'built in /home/alice/src' };
+  const rec = { ...base(), body: 'built in /ho' + 'me/alice/src' };
   assert.ok(codes(validateRecord(rec, { tax })).includes('E_PRIVACY'));
   assert.ok(validateRecord(rec, { tax, privacy: false }).ok);
   assert.throws(() => createRecord({ type: 'pitfall', title: 't', body: rec.body, tags: ['build'] }, { tax }), (e) => /private material/.test(e.message));
