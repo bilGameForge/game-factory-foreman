@@ -1,0 +1,18 @@
+{
+  "name": "game-factory-foreman",
+  "version": "0.1.0",
+  "description": "Game factory foreman: personas, machinery catalog and the central register of operations, pitfalls, learnings and improvements (FLX flx.record).",
+  "private": true,
+  "license": "Apache-2.0",
+  "type": "module",
+  "bin": { "foreman": "bin/foreman" },
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "foreman": "node bin/foreman",
+    "lint": "node scripts/verify.mjs",
+    "test": "node --test",
+    "render": "node scripts/render-docs.mjs",
+    "sync-flx": "node scripts/sync-flx.mjs",
+    "verify": "node scripts/verify.mjs && node --test"
+  }
+}

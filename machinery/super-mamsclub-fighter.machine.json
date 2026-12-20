@@ -1,0 +1,57 @@
+{
+  "flx": {
+    "emits": [
+      "flx.event (via adapters)",
+      "flx.record (.flx/records)"
+    ]
+  },
+  "kind": "fm.machine",
+  "id": "super-mamsclub-fighter",
+  "name": "Super Mamsclub Fighter",
+  "class": "product",
+  "role": "fm:role.product",
+  "summary": "2.5D versus fighter in three.js with twelve rigged characters and a deterministic 60 Hz sim.",
+  "repo": {
+    "url": "https://github.com/bsommers/super-mamsclub-fighter",
+    "visibility": "public"
+  },
+  "status": "active",
+  "capabilities": [
+    {
+      "id": "play",
+      "summary": "Playable build of the game",
+      "surface": [
+        "web"
+      ]
+    }
+  ],
+  "dependsOn": [
+    "game-factory"
+  ],
+  "owners": {
+    "primary": "designer",
+    "secondary": [
+      "inspector"
+    ]
+  },
+  "health": [
+    {
+      "id": "gate",
+      "kind": "manual",
+      "description": "Run the game's own test gate and smoke the shipped artifact (see its AGENTS.md)",
+      "target": "green",
+      "cadence": "per release"
+    }
+  ],
+  "pitfalls": [
+    {
+      "ref": "learnings:docs/LEARNINGS-SUPER-MAMSCLUB-FIGHTER.md",
+      "note": "prose source; ingest with foreman ingest learnings"
+    }
+  ],
+  "tags": [
+    "fm:role.product",
+    "fm:stack.threejs",
+    "fm:stack.web"
+  ]
+}

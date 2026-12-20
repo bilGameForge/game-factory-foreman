@@ -1,0 +1,57 @@
+{
+  "flx": {
+    "emits": [
+      "flx.event (via adapters)",
+      "flx.record (.flx/records)"
+    ]
+  },
+  "kind": "fm.machine",
+  "id": "rat-ops",
+  "name": "RAT OPS",
+  "class": "product",
+  "role": "fm:role.product",
+  "summary": "First-person shooter built with the factory (Godot 4 and Blender); source of the first learnings.",
+  "repo": {
+    "url": "https://github.com/bsommers/callofcheeseduty-ratops",
+    "visibility": "public"
+  },
+  "status": "active",
+  "capabilities": [
+    {
+      "id": "play",
+      "summary": "Playable build of the game",
+      "surface": [
+        "web"
+      ]
+    }
+  ],
+  "dependsOn": [
+    "game-factory"
+  ],
+  "owners": {
+    "primary": "designer",
+    "secondary": [
+      "inspector"
+    ]
+  },
+  "health": [
+    {
+      "id": "gate",
+      "kind": "manual",
+      "description": "Run the game's own test gate and smoke the shipped artifact (see its AGENTS.md)",
+      "target": "green",
+      "cadence": "per release"
+    }
+  ],
+  "pitfalls": [
+    {
+      "ref": "learnings:docs/LEARNINGS.md",
+      "note": "prose source; ingest with foreman ingest learnings"
+    }
+  ],
+  "tags": [
+    "fm:role.product",
+    "fm:stack.godot",
+    "fm:stack.blender"
+  ]
+}

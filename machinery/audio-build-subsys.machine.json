@@ -1,0 +1,87 @@
+{
+  "flx": {
+    "emits": [
+      "ab:*",
+      "audio.lock.json",
+      ".audio.json sidecars"
+    ],
+    "consumes": [
+      "audio.toml"
+    ]
+  },
+  "kind": "fm.machine",
+  "id": "audio-build-subsys",
+  "name": "audio-build-subsys",
+  "class": "repo",
+  "role": "fm:role.generator",
+  "summary": "Music, sound effects and speech from a TOML manifest via Lyria, Gemini TTS and procedural providers; priced plans, lock file and provenance sidecars.",
+  "repo": {
+    "url": "https://github.com/bsommers/audio-build-subsys",
+    "visibility": "public"
+  },
+  "status": "active",
+  "languages": [
+    "python"
+  ],
+  "capabilities": [
+    {
+      "id": "plan",
+      "summary": "Free preview of a paid audio build",
+      "surface": [
+        "cli"
+      ]
+    },
+    {
+      "id": "build",
+      "summary": "Build assets with budget caps",
+      "surface": [
+        "cli"
+      ]
+    },
+    {
+      "id": "sfx",
+      "summary": "Free procedural retro sound effects",
+      "surface": [
+        "cli"
+      ]
+    },
+    {
+      "id": "mcp",
+      "summary": "MCP server audio-build-mcp",
+      "surface": [
+        "mcp"
+      ]
+    }
+  ],
+  "interfaces": {
+    "entry": "uv run audio-build",
+    "envelope": "bare",
+    "exitCodes": "0..7 and 130 (3 missing credential, 7 budget)"
+  },
+  "owners": {
+    "primary": "machinist",
+    "secondary": [
+      "foreman"
+    ]
+  },
+  "health": [
+    {
+      "id": "plan",
+      "kind": "command",
+      "description": "Plan of the example manifest is free and succeeds",
+      "check": "uv run audio-build plan examples/audio.toml",
+      "target": "exit 0",
+      "cadence": "per change"
+    }
+  ],
+  "pitfalls": [
+    {
+      "ref": "learnings:docs/LEARNINGS.md",
+      "note": "prose source; ingest with foreman ingest learnings"
+    }
+  ],
+  "tags": [
+    "fm:role.generator",
+    "fm:stack.python"
+  ]
+}

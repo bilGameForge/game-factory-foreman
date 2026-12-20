@@ -1,0 +1,100 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://bsommers.github.io/game-factory-foreman/schemas/fm.persona.v1.json",
+  "title": "Foreman persona (flx/1 extension document kind fm.persona)",
+  "description": "A role on the factory floor with a mandate, record types it writes, cadence, AI-agent prompts and human checklists.",
+  "type": "object",
+  "required": ["flx", "kind", "id", "name", "summary", "mandate", "inputs", "outputs", "writes", "cadence", "authority", "prompts", "checklists"],
+  "additionalProperties": false,
+  "patternProperties": { "^x_[a-z0-9_]{1,64}$": {} },
+  "properties": {
+    "flx": { "const": 1 },
+    "kind": { "const": "fm.persona" },
+    "id": { "enum": ["foreman", "designer", "machinist", "inspector", "analyst", "manager"] },
+    "name": { "type": "string", "minLength": 1, "maxLength": 80 },
+    "summary": { "type": "string", "minLength": 1, "maxLength": 300 },
+    "mandate": { "type": "string", "minLength": 1, "maxLength": 1200 },
+    "inputs": { "type": "array", "minItems": 1, "items": { "type": "string", "maxLength": 300 } },
+    "outputs": { "type": "array", "minItems": 1, "items": { "type": "string", "maxLength": 300 } },
+    "writes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["type", "when"],
+        "additionalProperties": false,
+        "properties": {
+          "type": { "enum": ["fm:Operation", "fm:Pitfall", "fm:Learning", "fm:Improvement", "fm:Decision", "fm:Incident", "fm:Metric", "fm:Review"] },
+          "when": { "type": "string", "maxLength": 300 }
+        }
+      }
+    },
+    "cadence": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["kind", "when"],
+        "additionalProperties": false,
+        "properties": {
+          "kind": { "enum": ["schedule", "event", "manual"] },
+          "when": { "type": "string", "maxLength": 300 }
+        }
+      }
+    },
+    "authority": {
+      "type": "object",
+      "required": ["transitions"],
+      "additionalProperties": false,
+      "properties": {
+        "transitions": { "type": "array", "items": { "type": "string", "pattern": "^[a-z_]+>[a-z_]+$" } },
+        "notes": { "type": "string", "maxLength": 500 }
+      }
+    },
+    "tools": { "type": "array", "items": { "type": "string", "maxLength": 200 } },
+    "modelGuidance": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "tier": { "enum": ["haiku", "sonnet", "opus"] },
+        "notes": { "type": "string", "maxLength": 500 }
+      }
+    },
+    "collaborates": { "type": "array", "items": { "enum": ["foreman", "designer", "machinist", "inspector", "analyst", "manager"] }, "uniqueItems": true },
+    "prompts": {
+      "type": "object",
+      "required": ["system", "tasks"],
+      "additionalProperties": false,
+      "properties": {
+        "system": { "type": "string", "minLength": 20, "maxLength": 4000 },
+        "tasks": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": ["id", "title", "prompt"],
+            "additionalProperties": false,
+            "properties": {
+              "id": { "type": "string", "pattern": "^[a-z][a-z0-9_.-]{0,63}$" },
+              "title": { "type": "string", "maxLength": 120 },
+              "prompt": { "type": "string", "minLength": 20, "maxLength": 4000 }
+            }
+          }
+        }
+      }
+    },
+    "checklists": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "title", "items"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z][a-z0-9_.-]{0,63}$" },
+          "title": { "type": "string", "maxLength": 120 },
+          "items": { "type": "array", "minItems": 1, "items": { "type": "string", "maxLength": 300 } }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "flx": {
+    "emits": [
+      "flx.event (via adapters)",
+      "flx.record (.flx/records)"
+    ]
+  },
+  "kind": "fm.machine",
+  "id": "pallet-runner",
+  "name": "Pallet Runner",
+  "class": "product",
+  "role": "fm:role.product",
+  "summary": "Warehouse platform runner: run, climb, jump and stun, hazards, contracts and three runner builds.",
+  "repo": {
+    "url": "https://github.com/bsommers/pallet-runner",
+    "visibility": "unknown"
+  },
+  "status": "active",
+  "capabilities": [
+    {
+      "id": "play",
+      "summary": "Playable build of the game",
+      "surface": [
+        "web"
+      ]
+    }
+  ],
+  "dependsOn": [
+    "game-factory"
+  ],
+  "owners": {
+    "primary": "designer",
+    "secondary": [
+      "inspector"
+    ]
+  },
+  "health": [
+    {
+      "id": "gate",
+      "kind": "manual",
+      "description": "Run the game's own test gate and smoke the shipped artifact (see its AGENTS.md)",
+      "target": "green",
+      "cadence": "per release"
+    }
+  ],
+  "pitfalls": [
+    {
+      "ref": "learnings:docs/LEARNINGS.md",
+      "note": "prose source; ingest with foreman ingest learnings"
+    }
+  ],
+  "tags": [
+    "fm:role.product",
+    "fm:stack.web"
+  ]
+}

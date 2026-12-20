@@ -1,0 +1,79 @@
+{
+  "flx": {
+    "emits": [
+      "aa:*"
+    ]
+  },
+  "kind": "fm.machine",
+  "id": "ai-audio-pipeline",
+  "name": "ai-audio-pipeline",
+  "class": "repo",
+  "role": "fm:role.generator",
+  "summary": "Game audio generation with Lyria, loop crossfading, frame-locked stem verification and non-destructive Godot 4 wiring; one dispatcher behind CLI, MCP and Python.",
+  "repo": {
+    "url": "https://github.com/bsommers/ai-audio-pipeline",
+    "visibility": "public"
+  },
+  "status": "active",
+  "languages": [
+    "python"
+  ],
+  "capabilities": [
+    {
+      "id": "generate-music",
+      "summary": "Batch music and stem generation",
+      "surface": [
+        "cli",
+        "mcp",
+        "lib"
+      ]
+    },
+    {
+      "id": "verify-sync",
+      "summary": "Frame-locked stem alignment check",
+      "surface": [
+        "cli"
+      ]
+    },
+    {
+      "id": "crossfade-loop",
+      "summary": "FFmpeg equal-power loop smoothing",
+      "surface": [
+        "cli"
+      ]
+    },
+    {
+      "id": "godot-wiring",
+      "summary": "Generate .import sidecars, bus layout and autoload",
+      "surface": [
+        "cli"
+      ]
+    }
+  ],
+  "interfaces": {
+    "entry": "ai-audio",
+    "envelope": "bare",
+    "exitCodes": "0..10 (UPPER_CASE error codes)"
+  },
+  "owners": {
+    "primary": "machinist",
+    "secondary": [
+      "foreman"
+    ]
+  },
+  "health": [
+    {
+      "id": "offline-gate",
+      "kind": "command",
+      "description": "Offline gate across 8 tiers with the fake backend",
+      "check": "scripts/verify.sh",
+      "target": "exit 0",
+      "cadence": "per change"
+    }
+  ],
+  "tags": [
+    "fm:role.generator",
+    "fm:stack.python",
+    "fm:stack.godot"
+  ]
+}

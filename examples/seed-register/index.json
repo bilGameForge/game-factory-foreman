@@ -1,0 +1,1124 @@
+{
+  "flx": 1,
+  "kind": "fm.index",
+  "version": 1,
+  "asOf": "2026-12-01T12:00:00.000Z",
+  "counts": {
+    "records": 40,
+    "invalid": 0,
+    "heads": 40,
+    "chains": 40,
+    "byType": {
+      "fm:Learning": 28,
+      "fm:Pitfall": 12
+    },
+    "byStatus": {
+      "proposed": 40
+    },
+    "byTag": {
+      "fm:area.agents": 8,
+      "fm:area.tooling": 9,
+      "fm:area.docs": 3,
+      "fm:area.process": 4,
+      "fm:area.audio": 5,
+      "fm:stack.godot": 1,
+      "fm:area.assets": 13,
+      "fm:stack.blender": 2,
+      "fm:area.design": 4,
+      "fm:area.security": 3,
+      "fm:stack.meshy": 4,
+      "fm:area.testing": 11,
+      "fm:area.build": 5,
+      "fm:area.art": 8,
+      "fm:area.infra": 2,
+      "fm:stack.web": 2,
+      "fm:area.release": 2,
+      "fm:stack.bevy": 1,
+      "fm:area.gameplay.balance": 3,
+      "fm:stack.threejs": 3,
+      "fm:stack.node": 2,
+      "fm:area.gameplay.defense": 1,
+      "fm:area.gameplay.combat": 1
+    }
+  },
+  "heads": [
+    "01M8RQKQG0038V1MNY2DE1SQY7",
+    "01M8RQKQG0038V1MNY2DE1SQY8",
+    "01M8RQKQG0038V1MNY2DE1SQY9",
+    "01M8RQKQG0038V1MNY2DE1SQYA",
+    "01M8RQKQG0038V1MNY2DE1SQYB",
+    "01M8RQKQG0038V1MNY2DE1SQYC",
+    "01M8RQKQG0038V1MNY2DE1SQYD",
+    "01M8RQKQG0038V1MNY2DE1SQYE",
+    "01M8RQKQG0038V1MNY2DE1SQYF",
+    "01M8RQKQG0038V1MNY2DE1SQYG",
+    "01M8RQKQG0038V1MNY2DE1SQYH",
+    "01M8RQKQG0038V1MNY2DE1SQYJ",
+    "01M8RQKQG0038V1MNY2DE1SQYK",
+    "01M8RQKQG0038V1MNY2DE1SQYM",
+    "01M8RQKQG0038V1MNY2DE1SQYN",
+    "01M8RQKQG0038V1MNY2DE1SQYP",
+    "01M8RQKQG0038V1MNY2DE1SQYQ",
+    "01M8RQKQG0038V1MNY2DE1SQYR",
+    "01M8RQKQG0038V1MNY2DE1SQYS",
+    "01M8RQKQG0038V1MNY2DE1SQYT",
+    "01M8RQKQG0038V1MNY2DE1SQYV",
+    "01M8RQKQG0038V1MNY2DE1SQYW",
+    "01M8RQKQG0038V1MNY2DE1SQYX",
+    "01M8RQKQG0038V1MNY2DE1SQYY",
+    "01M8RQKQG0038V1MNY2DE1SQYZ",
+    "01M8RQKQG0038V1MNY2DE1SQZ0",
+    "01M8RQKQG0038V1MNY2DE1SQZ1",
+    "01M8RQKQG0038V1MNY2DE1SQZ2",
+    "01M8RQKQG0038V1MNY2DE1SQZ3",
+    "01M8RQKQG0038V1MNY2DE1SQZ4",
+    "01M8RQKQG0038V1MNY2DE1SQZ5",
+    "01M8RQKQG0038V1MNY2DE1SQZ6",
+    "01M8RQKQG0038V1MNY2DE1SQZ7",
+    "01M8RQKQG0038V1MNY2DE1SQZ8",
+    "01M8RQKQG0038V1MNY2DE1SQZ9",
+    "01M8RQKQG0038V1MNY2DE1SQZA",
+    "01M8RQKQG0038V1MNY2DE1SQZB",
+    "01M8RQKQG0038V1MNY2DE1SQZC",
+    "01M8RQKQG0038V1MNY2DE1SQZD",
+    "01M8RQKQG0038V1MNY2DE1SQZE"
+  ],
+  "forks": [],
+  "duplicates": [],
+  "chains": {
+    "01M8RQKQG0038V1MNY2DE1SQY7": [
+      "01M8RQKQG0038V1MNY2DE1SQY7"
+    ],
+    "01M8RQKQG0038V1MNY2DE1SQY8": [
+      "01M8RQKQG0038V1MNY2DE1SQY8"
+    ],
+    "01M8RQKQG0038V1MNY2DE1SQY9": [
+      "01M8RQKQG0038V1MNY2DE1SQY9"
+    ],
+    "01M8RQKQG0038V1MNY2DE1SQYA": [
+      "01M8RQKQG0038V1MNY2DE1SQYA"
+    ],
+    "01M8RQKQG0038V1MNY2DE1SQYB": [
+      "01M8RQKQG0038V1MNY2DE1SQYB"
+    ],
+    "01M8RQKQG0038V1MNY2DE1SQYC": [
+      "01M8RQKQG0038V1MNY2DE1SQYC"
+    ],
+    "01M8RQKQG0038V1MNY2DE1SQYD": [
+      "01M8RQKQG0038V1MNY2DE1SQYD"
+    ],
+    "01M8RQKQG0038V1MNY2DE1SQYE": [
+      "01M8RQKQG0038V1MNY2DE1SQYE"
+    ],
+    "01M8RQKQG0038V1MNY2DE1SQYF": [
+      "01M8RQKQG0038V1MNY2DE1SQYF"
+    ],
+    "01M8RQKQG0038V1MNY2DE1SQYG": [
+      "01M8RQKQG0038V1MNY2DE1SQYG"
+    ],
+    "01M8RQKQG0038V1MNY2DE1SQYH": [
+      "01M8RQKQG0038V1MNY2DE1SQYH"
+    ],
+    "01M8RQKQG0038V1MNY2DE1SQYJ": [
+      "01M8RQKQG0038V1MNY2DE1SQYJ"
+    ],
+    "01M8RQKQG0038V1MNY2DE1SQYK": [
+      "01M8RQKQG0038V1MNY2DE1SQYK"
+    ],
+    "01M8RQKQG0038V1MNY2DE1SQYM": [
+      "01M8RQKQG0038V1MNY2DE1SQYM"
+    ],
+    "01M8RQKQG0038V1MNY2DE1SQYN": [
+      "01M8RQKQG0038V1MNY2DE1SQYN"
+    ],
+    "01M8RQKQG0038V1MNY2DE1SQYP": [
+      "01M8RQKQG0038V1MNY2DE1SQYP"
+    ],
+    "01M8RQKQG0038V1MNY2DE1SQYQ": [
+      "01M8RQKQG0038V1MNY2DE1SQYQ"
+    ],
+    "01M8RQKQG0038V1MNY2DE1SQYR": [
+      "01M8RQKQG0038V1MNY2DE1SQYR"
+    ],
+    "01M8RQKQG0038V1MNY2DE1SQYS": [
+      "01M8RQKQG0038V1MNY2DE1SQYS"
+    ],
+    "01M8RQKQG0038V1MNY2DE1SQYT": [
+      "01M8RQKQG0038V1MNY2DE1SQYT"
+    ],
+    "01M8RQKQG0038V1MNY2DE1SQYV": [
+      "01M8RQKQG0038V1MNY2DE1SQYV"
+    ],
+    "01M8RQKQG0038V1MNY2DE1SQYW": [
+      "01M8RQKQG0038V1MNY2DE1SQYW"
+    ],
+    "01M8RQKQG0038V1MNY2DE1SQYX": [
+      "01M8RQKQG0038V1MNY2DE1SQYX"
+    ],
+    "01M8RQKQG0038V1MNY2DE1SQYY": [
+      "01M8RQKQG0038V1MNY2DE1SQYY"
+    ],
+    "01M8RQKQG0038V1MNY2DE1SQYZ": [
+      "01M8RQKQG0038V1MNY2DE1SQYZ"
+    ],
+    "01M8RQKQG0038V1MNY2DE1SQZ0": [
+      "01M8RQKQG0038V1MNY2DE1SQZ0"
+    ],
+    "01M8RQKQG0038V1MNY2DE1SQZ1": [
+      "01M8RQKQG0038V1MNY2DE1SQZ1"
+    ],
+    "01M8RQKQG0038V1MNY2DE1SQZ2": [
+      "01M8RQKQG0038V1MNY2DE1SQZ2"
+    ],
+    "01M8RQKQG0038V1MNY2DE1SQZ3": [
+      "01M8RQKQG0038V1MNY2DE1SQZ3"
+    ],
+    "01M8RQKQG0038V1MNY2DE1SQZ4": [
+      "01M8RQKQG0038V1MNY2DE1SQZ4"
+    ],
+    "01M8RQKQG0038V1MNY2DE1SQZ5": [
+      "01M8RQKQG0038V1MNY2DE1SQZ5"
+    ],
+    "01M8RQKQG0038V1MNY2DE1SQZ6": [
+      "01M8RQKQG0038V1MNY2DE1SQZ6"
+    ],
+    "01M8RQKQG0038V1MNY2DE1SQZ7": [
+      "01M8RQKQG0038V1MNY2DE1SQZ7"
+    ],
+    "01M8RQKQG0038V1MNY2DE1SQZ8": [
+      "01M8RQKQG0038V1MNY2DE1SQZ8"
+    ],
+    "01M8RQKQG0038V1MNY2DE1SQZ9": [
+      "01M8RQKQG0038V1MNY2DE1SQZ9"
+    ],
+    "01M8RQKQG0038V1MNY2DE1SQZA": [
+      "01M8RQKQG0038V1MNY2DE1SQZA"
+    ],
+    "01M8RQKQG0038V1MNY2DE1SQZB": [
+      "01M8RQKQG0038V1MNY2DE1SQZB"
+    ],
+    "01M8RQKQG0038V1MNY2DE1SQZC": [
+      "01M8RQKQG0038V1MNY2DE1SQZC"
+    ],
+    "01M8RQKQG0038V1MNY2DE1SQZD": [
+      "01M8RQKQG0038V1MNY2DE1SQZD"
+    ],
+    "01M8RQKQG0038V1MNY2DE1SQZE": [
+      "01M8RQKQG0038V1MNY2DE1SQZE"
+    ]
+  },
+  "diagnostics": [],
+  "records": {
+    "01M8RQKQG0038V1MNY2DE1SQY7": {
+      "type": "fm:Learning",
+      "status": "proposed",
+      "effectiveStatus": "proposed",
+      "head": true,
+      "writer": "ingest",
+      "source": "central",
+      "file": "ingest.jsonl",
+      "line": 1,
+      "t": "2026-12-01T12:00:00.000Z",
+      "title": "In-process subagents die with the orchestrator session",
+      "repo": "bsommers/game-factory",
+      "machine": "game-factory",
+      "tags": [
+        "fm:area.agents",
+        "fm:area.tooling",
+        "fm:area.docs"
+      ],
+      "supersedes": null,
+      "supersededBy": null,
+      "chain": "01M8RQKQG0038V1MNY2DE1SQY7"
+    },
+    "01M8RQKQG0038V1MNY2DE1SQY8": {
+      "type": "fm:Pitfall",
+      "status": "proposed",
+      "effectiveStatus": "proposed",
+      "head": true,
+      "writer": "ingest",
+      "source": "central",
+      "file": "ingest.jsonl",
+      "line": 2,
+      "t": "2026-12-01T12:00:00.000Z",
+      "title": "pkill -f <pattern> kills your own shell when your command line contains the pattern",
+      "severity": "high",
+      "repo": "bsommers/game-factory",
+      "machine": "game-factory",
+      "tags": [
+        "fm:area.process"
+      ],
+      "supersedes": null,
+      "supersededBy": null,
+      "chain": "01M8RQKQG0038V1MNY2DE1SQY8"
+    },
+    "01M8RQKQG0038V1MNY2DE1SQY9": {
+      "type": "fm:Learning",
+      "status": "proposed",
+      "effectiveStatus": "proposed",
+      "head": true,
+      "writer": "ingest",
+      "source": "central",
+      "file": "ingest.jsonl",
+      "line": 3,
+      "t": "2026-12-01T12:00:00.000Z",
+      "title": "Godot imports WAV as QOA on some setups",
+      "repo": "bsommers/game-factory",
+      "machine": "game-factory",
+      "tags": [
+        "fm:area.audio",
+        "fm:stack.godot"
+      ],
+      "supersedes": null,
+      "supersededBy": null,
+      "chain": "01M8RQKQG0038V1MNY2DE1SQY9"
+    },
+    "01M8RQKQG0038V1MNY2DE1SQYA": {
+      "type": "fm:Learning",
+      "status": "proposed",
+      "effectiveStatus": "proposed",
+      "head": true,
+      "writer": "ingest",
+      "source": "central",
+      "file": "ingest.jsonl",
+      "line": 4,
+      "t": "2026-12-01T12:00:00.000Z",
+      "title": "Procedural Blender builders (hero.py, rats.py, props.py) get a coherent, rigged, budgeted result",
+      "repo": "bsommers/game-factory",
+      "machine": "game-factory",
+      "tags": [
+        "fm:area.assets",
+        "fm:stack.blender"
+      ],
+      "supersedes": null,
+      "supersededBy": null,
+      "chain": "01M8RQKQG0038V1MNY2DE1SQYA"
+    },
+    "01M8RQKQG0038V1MNY2DE1SQYB": {
+      "type": "fm:Pitfall",
+      "status": "proposed",
+      "effectiveStatus": "proposed",
+      "head": true,
+      "writer": "ingest",
+      "source": "central",
+      "file": "ingest.jsonl",
+      "line": 5,
+      "t": "2026-12-01T12:00:00.000Z",
+      "title": "Agents can't listen to audio or judge feel",
+      "severity": "medium",
+      "repo": "bsommers/game-factory",
+      "machine": "game-factory",
+      "tags": [
+        "fm:area.audio",
+        "fm:area.agents",
+        "fm:area.design"
+      ],
+      "supersedes": null,
+      "supersededBy": null,
+      "chain": "01M8RQKQG0038V1MNY2DE1SQYB"
+    },
+    "01M8RQKQG0038V1MNY2DE1SQYC": {
+      "type": "fm:Learning",
+      "status": "proposed",
+      "effectiveStatus": "proposed",
+      "head": true,
+      "writer": "ingest",
+      "source": "central",
+      "file": "ingest.jsonl",
+      "line": 6,
+      "t": "2026-12-01T12:00:00.000Z",
+      "title": "A stud brick is not a voxel",
+      "factory": "arthurian",
+      "repo": "bsommers/game-factory",
+      "machine": "game-factory",
+      "tags": [
+        "fm:area.process"
+      ],
+      "supersedes": null,
+      "supersededBy": null,
+      "chain": "01M8RQKQG0038V1MNY2DE1SQYC"
+    },
+    "01M8RQKQG0038V1MNY2DE1SQYD": {
+      "type": "fm:Pitfall",
+      "status": "proposed",
+      "effectiveStatus": "proposed",
+      "head": true,
+      "writer": "ingest",
+      "source": "central",
+      "file": "ingest.jsonl",
+      "line": 7,
+      "t": "2026-12-01T12:00:00.000Z",
+      "title": "Do not ask an image model to typeset a contact sheet",
+      "severity": "medium",
+      "factory": "arthurian",
+      "repo": "bsommers/game-factory",
+      "machine": "game-factory",
+      "tags": [
+        "fm:area.assets",
+        "fm:area.tooling"
+      ],
+      "supersedes": null,
+      "supersededBy": null,
+      "chain": "01M8RQKQG0038V1MNY2DE1SQYD"
+    },
+    "01M8RQKQG0038V1MNY2DE1SQYE": {
+      "type": "fm:Learning",
+      "status": "proposed",
+      "effectiveStatus": "proposed",
+      "head": true,
+      "writer": "ingest",
+      "source": "central",
+      "file": "ingest.jsonl",
+      "line": 8,
+      "t": "2026-12-01T12:00:00.000Z",
+      "title": "Reference photos used as Meshy inputs stay gitignored",
+      "factory": "arthurian",
+      "repo": "bsommers/game-factory",
+      "machine": "game-factory",
+      "tags": [
+        "fm:area.assets",
+        "fm:area.security",
+        "fm:stack.meshy"
+      ],
+      "supersedes": null,
+      "supersededBy": null,
+      "chain": "01M8RQKQG0038V1MNY2DE1SQYE"
+    },
+    "01M8RQKQG0038V1MNY2DE1SQYF": {
+      "type": "fm:Learning",
+      "status": "proposed",
+      "effectiveStatus": "proposed",
+      "head": true,
+      "writer": "ingest",
+      "source": "central",
+      "file": "ingest.jsonl",
+      "line": 9,
+      "t": "2026-12-01T12:00:00.000Z",
+      "title": "A gold recolor should be generated from the reference image, then checked against the helm, face",
+      "factory": "arthurian",
+      "repo": "bsommers/game-factory",
+      "machine": "game-factory",
+      "tags": [
+        "fm:area.process"
+      ],
+      "supersedes": null,
+      "supersededBy": null,
+      "chain": "01M8RQKQG0038V1MNY2DE1SQYF"
+    },
+    "01M8RQKQG0038V1MNY2DE1SQYG": {
+      "type": "fm:Pitfall",
+      "status": "proposed",
+      "effectiveStatus": "proposed",
+      "head": true,
+      "writer": "ingest",
+      "source": "central",
+      "file": "ingest.jsonl",
+      "line": 10,
+      "t": "2026-12-01T12:00:00.000Z",
+      "title": "library audit --public is supposed to fail while the license is UNLICENSED",
+      "severity": "medium",
+      "factory": "arthurian",
+      "repo": "bsommers/game-factory",
+      "machine": "game-factory",
+      "tags": [
+        "fm:area.security",
+        "fm:area.testing"
+      ],
+      "supersedes": null,
+      "supersededBy": null,
+      "chain": "01M8RQKQG0038V1MNY2DE1SQYG"
+    },
+    "01M8RQKQG0038V1MNY2DE1SQYH": {
+      "type": "fm:Pitfall",
+      "status": "proposed",
+      "effectiveStatus": "proposed",
+      "head": true,
+      "writer": "ingest",
+      "source": "central",
+      "file": "ingest.jsonl",
+      "line": 11,
+      "t": "2026-12-01T12:00:00.000Z",
+      "title": "Dynamic import is invisible to the bundler",
+      "severity": "medium",
+      "factory": "catxzzon",
+      "repo": "bsommers/game-factory",
+      "machine": "game-factory",
+      "tags": [
+        "fm:area.build",
+        "fm:area.testing",
+        "fm:area.art"
+      ],
+      "supersedes": null,
+      "supersededBy": null,
+      "chain": "01M8RQKQG0038V1MNY2DE1SQYH"
+    },
+    "01M8RQKQG0038V1MNY2DE1SQYJ": {
+      "type": "fm:Pitfall",
+      "status": "proposed",
+      "effectiveStatus": "proposed",
+      "head": true,
+      "writer": "ingest",
+      "source": "central",
+      "file": "ingest.jsonl",
+      "line": 12,
+      "t": "2026-12-01T12:00:00.000Z",
+      "title": "Probing a native binary opened a real window",
+      "severity": "medium",
+      "factory": "catxzzon",
+      "repo": "bsommers/game-factory",
+      "machine": "game-factory",
+      "tags": [
+        "fm:area.infra",
+        "fm:area.tooling"
+      ],
+      "supersedes": null,
+      "supersededBy": null,
+      "chain": "01M8RQKQG0038V1MNY2DE1SQYJ"
+    },
+    "01M8RQKQG0038V1MNY2DE1SQYK": {
+      "type": "fm:Pitfall",
+      "status": "proposed",
+      "effectiveStatus": "proposed",
+      "head": true,
+      "writer": "ingest",
+      "source": "central",
+      "file": "ingest.jsonl",
+      "line": 13,
+      "t": "2026-12-01T12:00:00.000Z",
+      "title": "Tests that rebuild shared output race each other",
+      "severity": "medium",
+      "factory": "catxzzon",
+      "repo": "bsommers/game-factory",
+      "machine": "game-factory",
+      "tags": [
+        "fm:area.testing",
+        "fm:area.build",
+        "fm:stack.web"
+      ],
+      "supersedes": null,
+      "supersededBy": null,
+      "chain": "01M8RQKQG0038V1MNY2DE1SQYK"
+    },
+    "01M8RQKQG0038V1MNY2DE1SQYM": {
+      "type": "fm:Pitfall",
+      "status": "proposed",
+      "effectiveStatus": "proposed",
+      "head": true,
+      "writer": "ingest",
+      "source": "central",
+      "file": "ingest.jsonl",
+      "line": 14,
+      "t": "2026-12-01T12:00:00.000Z",
+      "title": "Look at the art, then measure it",
+      "severity": "medium",
+      "factory": "catxzzon",
+      "repo": "bsommers/game-factory",
+      "machine": "game-factory",
+      "tags": [
+        "fm:area.art",
+        "fm:area.release",
+        "fm:area.assets"
+      ],
+      "supersedes": null,
+      "supersededBy": null,
+      "chain": "01M8RQKQG0038V1MNY2DE1SQYM"
+    },
+    "01M8RQKQG0038V1MNY2DE1SQYN": {
+      "type": "fm:Pitfall",
+      "status": "proposed",
+      "effectiveStatus": "proposed",
+      "head": true,
+      "writer": "ingest",
+      "source": "central",
+      "file": "ingest.jsonl",
+      "line": 15,
+      "t": "2026-12-01T12:00:00.000Z",
+      "title": "Mutation checks find tests that agree with the bug",
+      "severity": "medium",
+      "factory": "catxzzon",
+      "repo": "bsommers/game-factory",
+      "machine": "game-factory",
+      "tags": [
+        "fm:area.testing"
+      ],
+      "supersedes": null,
+      "supersededBy": null,
+      "chain": "01M8RQKQG0038V1MNY2DE1SQYN"
+    },
+    "01M8RQKQG0038V1MNY2DE1SQYP": {
+      "type": "fm:Learning",
+      "status": "proposed",
+      "effectiveStatus": "proposed",
+      "head": true,
+      "writer": "ingest",
+      "source": "central",
+      "file": "ingest.jsonl",
+      "line": 16,
+      "t": "2026-12-01T12:00:00.000Z",
+      "title": "Events between systems are Messages",
+      "factory": "cheesemageddon",
+      "repo": "bsommers/game-factory",
+      "machine": "game-factory",
+      "tags": [
+        "fm:area.build",
+        "fm:area.assets",
+        "fm:area.tooling",
+        "fm:stack.bevy"
+      ],
+      "supersedes": null,
+      "supersededBy": null,
+      "chain": "01M8RQKQG0038V1MNY2DE1SQYP"
+    },
+    "01M8RQKQG0038V1MNY2DE1SQYQ": {
+      "type": "fm:Pitfall",
+      "status": "proposed",
+      "effectiveStatus": "proposed",
+      "head": true,
+      "writer": "ingest",
+      "source": "central",
+      "file": "ingest.jsonl",
+      "line": 17,
+      "t": "2026-12-01T12:00:00.000Z",
+      "title": "B0001 (conflicting queries in one system) shows up when Added<T>/With filters overlap &mut access",
+      "severity": "medium",
+      "factory": "cheesemageddon",
+      "repo": "bsommers/game-factory",
+      "machine": "game-factory",
+      "tags": [
+        "fm:area.process"
+      ],
+      "supersedes": null,
+      "supersededBy": null,
+      "chain": "01M8RQKQG0038V1MNY2DE1SQYQ"
+    },
+    "01M8RQKQG0038V1MNY2DE1SQYR": {
+      "type": "fm:Learning",
+      "status": "proposed",
+      "effectiveStatus": "proposed",
+      "head": true,
+      "writer": "ingest",
+      "source": "central",
+      "file": "ingest.jsonl",
+      "line": 18,
+      "t": "2026-12-01T12:00:00.000Z",
+      "title": "Solari (bevysolari) forces the deferred renderer for the whole app",
+      "factory": "cheesemageddon",
+      "repo": "bsommers/game-factory",
+      "machine": "game-factory",
+      "tags": [
+        "fm:area.art"
+      ],
+      "supersedes": null,
+      "supersededBy": null,
+      "chain": "01M8RQKQG0038V1MNY2DE1SQYR"
+    },
+    "01M8RQKQG0038V1MNY2DE1SQYS": {
+      "type": "fm:Learning",
+      "status": "proposed",
+      "effectiveStatus": "proposed",
+      "head": true,
+      "writer": "ingest",
+      "source": "central",
+      "file": "ingest.jsonl",
+      "line": 19,
+      "t": "2026-12-01T12:00:00.000Z",
+      "title": "Asset paths resolve relative to the executable dir",
+      "factory": "cheesemageddon",
+      "repo": "bsommers/game-factory",
+      "machine": "game-factory",
+      "tags": [
+        "fm:area.assets"
+      ],
+      "supersedes": null,
+      "supersededBy": null,
+      "chain": "01M8RQKQG0038V1MNY2DE1SQYS"
+    },
+    "01M8RQKQG0038V1MNY2DE1SQYT": {
+      "type": "fm:Pitfall",
+      "status": "proposed",
+      "effectiveStatus": "proposed",
+      "head": true,
+      "writer": "ingest",
+      "source": "central",
+      "file": "ingest.jsonl",
+      "line": 20,
+      "t": "2026-12-01T12:00:00.000Z",
+      "title": "Symptom",
+      "severity": "high",
+      "factory": "cheesemageddon",
+      "repo": "bsommers/game-factory",
+      "machine": "game-factory",
+      "tags": [
+        "fm:area.infra",
+        "fm:area.art",
+        "fm:area.security"
+      ],
+      "supersedes": null,
+      "supersededBy": null,
+      "chain": "01M8RQKQG0038V1MNY2DE1SQYT"
+    },
+    "01M8RQKQG0038V1MNY2DE1SQYV": {
+      "type": "fm:Learning",
+      "status": "proposed",
+      "effectiveStatus": "proposed",
+      "head": true,
+      "writer": "ingest",
+      "source": "central",
+      "file": "ingest.jsonl",
+      "line": 21,
+      "t": "2026-12-01T12:00:00.000Z",
+      "title": "A binding contract beats good intentions",
+      "factory": "clubpharmacy",
+      "repo": "bsommers/game-factory",
+      "machine": "game-factory",
+      "tags": [
+        "fm:area.agents",
+        "fm:area.build"
+      ],
+      "supersedes": null,
+      "supersededBy": null,
+      "chain": "01M8RQKQG0038V1MNY2DE1SQYV"
+    },
+    "01M8RQKQG0038V1MNY2DE1SQYW": {
+      "type": "fm:Learning",
+      "status": "proposed",
+      "effectiveStatus": "proposed",
+      "head": true,
+      "writer": "ingest",
+      "source": "central",
+      "file": "ingest.jsonl",
+      "line": 22,
+      "t": "2026-12-01T12:00:00.000Z",
+      "title": "Fixed step, seeded rng on a plain {s}, plain-data state",
+      "factory": "clubpharmacy",
+      "repo": "bsommers/game-factory",
+      "machine": "game-factory",
+      "tags": [
+        "fm:area.testing"
+      ],
+      "supersedes": null,
+      "supersededBy": null,
+      "chain": "01M8RQKQG0038V1MNY2DE1SQYW"
+    },
+    "01M8RQKQG0038V1MNY2DE1SQYX": {
+      "type": "fm:Learning",
+      "status": "proposed",
+      "effectiveStatus": "proposed",
+      "head": true,
+      "writer": "ingest",
+      "source": "central",
+      "file": "ingest.jsonl",
+      "line": 23,
+      "t": "2026-12-01T12:00:00.000Z",
+      "title": "botplay.mjs --level <id> --seeds 1,2,3,4,5 per level is the gate (>= 80 %); only medium is",
+      "factory": "clubpharmacy",
+      "repo": "bsommers/game-factory",
+      "machine": "game-factory",
+      "tags": [
+        "fm:area.design",
+        "fm:area.gameplay.balance",
+        "fm:area.testing"
+      ],
+      "supersedes": null,
+      "supersededBy": null,
+      "chain": "01M8RQKQG0038V1MNY2DE1SQYX"
+    },
+    "01M8RQKQG0038V1MNY2DE1SQYY": {
+      "type": "fm:Learning",
+      "status": "proposed",
+      "effectiveStatus": "proposed",
+      "head": true,
+      "writer": "ingest",
+      "source": "central",
+      "file": "ingest.jsonl",
+      "line": 24,
+      "t": "2026-12-01T12:00:00.000Z",
+      "title": "One projection module",
+      "factory": "clubpharmacy",
+      "repo": "bsommers/game-factory",
+      "machine": "game-factory",
+      "tags": [
+        "fm:area.art"
+      ],
+      "supersedes": null,
+      "supersededBy": null,
+      "chain": "01M8RQKQG0038V1MNY2DE1SQYY"
+    },
+    "01M8RQKQG0038V1MNY2DE1SQYZ": {
+      "type": "fm:Learning",
+      "status": "proposed",
+      "effectiveStatus": "proposed",
+      "head": true,
+      "writer": "ingest",
+      "source": "central",
+      "file": "ingest.jsonl",
+      "line": 25,
+      "t": "2026-12-01T12:00:00.000Z",
+      "title": "Deterministic generated music (seeded) keeps songs reproducible; assert bars sum to the step count",
+      "factory": "clubpharmacy",
+      "repo": "bsommers/game-factory",
+      "machine": "game-factory",
+      "tags": [
+        "fm:area.audio",
+        "fm:area.testing"
+      ],
+      "supersedes": null,
+      "supersededBy": null,
+      "chain": "01M8RQKQG0038V1MNY2DE1SQYZ"
+    },
+    "01M8RQKQG0038V1MNY2DE1SQZ0": {
+      "type": "fm:Learning",
+      "status": "proposed",
+      "effectiveStatus": "proposed",
+      "head": true,
+      "writer": "ingest",
+      "source": "central",
+      "file": "ingest.jsonl",
+      "line": 26,
+      "t": "2026-12-01T12:00:00.000Z",
+      "title": "A web scaffold + three.js works",
+      "factory": "dumb-bunny",
+      "repo": "bsommers/game-factory",
+      "machine": "game-factory",
+      "tags": [
+        "fm:area.build",
+        "fm:area.audio",
+        "fm:area.art",
+        "fm:stack.threejs",
+        "fm:stack.node",
+        "fm:stack.web"
+      ],
+      "supersedes": null,
+      "supersededBy": null,
+      "chain": "01M8RQKQG0038V1MNY2DE1SQZ0"
+    },
+    "01M8RQKQG0038V1MNY2DE1SQZ1": {
+      "type": "fm:Learning",
+      "status": "proposed",
+      "effectiveStatus": "proposed",
+      "head": true,
+      "writer": "ingest",
+      "source": "central",
+      "file": "ingest.jsonl",
+      "line": 27,
+      "t": "2026-12-01T12:00:00.000Z",
+      "title": "Write the coordinate mapping as a checked formula, not prose",
+      "factory": "dumb-bunny",
+      "repo": "bsommers/game-factory",
+      "machine": "game-factory",
+      "tags": [
+        "fm:area.agents",
+        "fm:area.assets",
+        "fm:area.testing",
+        "fm:stack.threejs"
+      ],
+      "supersedes": null,
+      "supersededBy": null,
+      "chain": "01M8RQKQG0038V1MNY2DE1SQZ1"
+    },
+    "01M8RQKQG0038V1MNY2DE1SQZ2": {
+      "type": "fm:Learning",
+      "status": "proposed",
+      "effectiveStatus": "proposed",
+      "head": true,
+      "writer": "ingest",
+      "source": "central",
+      "file": "ingest.jsonl",
+      "line": 28,
+      "t": "2026-12-01T12:00:00.000Z",
+      "title": "The SWARM.md template said node <tracker>/bin/track.mjs and nothing substituted it -> fixed with",
+      "factory": "dumb-bunny",
+      "repo": "bsommers/game-factory",
+      "machine": "game-factory",
+      "tags": [
+        "fm:area.tooling",
+        "fm:area.agents",
+        "fm:stack.node"
+      ],
+      "supersedes": null,
+      "supersededBy": null,
+      "chain": "01M8RQKQG0038V1MNY2DE1SQZ2"
+    },
+    "01M8RQKQG0038V1MNY2DE1SQZ3": {
+      "type": "fm:Learning",
+      "status": "proposed",
+      "effectiveStatus": "proposed",
+      "head": true,
+      "writer": "ingest",
+      "source": "central",
+      "file": "ingest.jsonl",
+      "line": 29,
+      "t": "2026-12-01T12:00:00.000Z",
+      "title": "GLB with separate part meshes and no skin",
+      "factory": "dumb-bunny",
+      "repo": "bsommers/game-factory",
+      "machine": "game-factory",
+      "tags": [
+        "fm:area.assets",
+        "fm:area.art",
+        "fm:area.tooling"
+      ],
+      "supersedes": null,
+      "supersededBy": null,
+      "chain": "01M8RQKQG0038V1MNY2DE1SQZ3"
+    },
+    "01M8RQKQG0038V1MNY2DE1SQZ4": {
+      "type": "fm:Learning",
+      "status": "proposed",
+      "effectiveStatus": "proposed",
+      "head": true,
+      "writer": "ingest",
+      "source": "central",
+      "file": "ingest.jsonl",
+      "line": 30,
+      "t": "2026-12-01T12:00:00.000Z",
+      "title": "Search the sibling repos before modelling",
+      "factory": "dumb-bunny",
+      "repo": "bsommers/game-factory",
+      "machine": "game-factory",
+      "tags": [
+        "fm:area.assets",
+        "fm:area.design",
+        "fm:area.tooling",
+        "fm:stack.threejs",
+        "fm:stack.meshy"
+      ],
+      "supersedes": null,
+      "supersededBy": null,
+      "chain": "01M8RQKQG0038V1MNY2DE1SQZ4"
+    },
+    "01M8RQKQG0038V1MNY2DE1SQZ5": {
+      "type": "fm:Learning",
+      "status": "proposed",
+      "effectiveStatus": "proposed",
+      "head": true,
+      "writer": "ingest",
+      "source": "central",
+      "file": "ingest.jsonl",
+      "line": 31,
+      "t": "2026-12-01T12:00:00.000Z",
+      "title": "A / inside a /",
+      "factory": "pawfall",
+      "repo": "bsommers/game-factory",
+      "machine": "game-factory",
+      "tags": [
+        "fm:area.agents",
+        "fm:area.docs",
+        "fm:area.gameplay.defense"
+      ],
+      "supersedes": null,
+      "supersededBy": null,
+      "chain": "01M8RQKQG0038V1MNY2DE1SQZ5"
+    },
+    "01M8RQKQG0038V1MNY2DE1SQZ6": {
+      "type": "fm:Learning",
+      "status": "proposed",
+      "effectiveStatus": "proposed",
+      "head": true,
+      "writer": "ingest",
+      "source": "central",
+      "file": "ingest.jsonl",
+      "line": 32,
+      "t": "2026-12-01T12:00:00.000Z",
+      "title": "Check reach geometry before tuning",
+      "factory": "pawfall",
+      "repo": "bsommers/game-factory",
+      "machine": "game-factory",
+      "tags": [
+        "fm:area.gameplay.balance",
+        "fm:area.gameplay.combat",
+        "fm:area.tooling"
+      ],
+      "supersedes": null,
+      "supersededBy": null,
+      "chain": "01M8RQKQG0038V1MNY2DE1SQZ6"
+    },
+    "01M8RQKQG0038V1MNY2DE1SQZ7": {
+      "type": "fm:Learning",
+      "status": "proposed",
+      "effectiveStatus": "proposed",
+      "head": true,
+      "writer": "ingest",
+      "source": "central",
+      "file": "ingest.jsonl",
+      "line": 33,
+      "t": "2026-12-01T12:00:00.000Z",
+      "title": "Measure obstacle gaps from the screen EDGE with a landing gap, not from the clearance zone (first",
+      "factory": "pawfall",
+      "repo": "bsommers/game-factory",
+      "machine": "game-factory",
+      "tags": [
+        "fm:area.design"
+      ],
+      "supersedes": null,
+      "supersededBy": null,
+      "chain": "01M8RQKQG0038V1MNY2DE1SQZ7"
+    },
+    "01M8RQKQG0038V1MNY2DE1SQZ8": {
+      "type": "fm:Learning",
+      "status": "proposed",
+      "effectiveStatus": "proposed",
+      "head": true,
+      "writer": "ingest",
+      "source": "central",
+      "file": "ingest.jsonl",
+      "line": 34,
+      "t": "2026-12-01T12:00:00.000Z",
+      "title": "PixBuf.outline only paints transparent pixels and adds outside the art",
+      "factory": "pawfall",
+      "repo": "bsommers/game-factory",
+      "machine": "game-factory",
+      "tags": [
+        "fm:area.art",
+        "fm:area.assets",
+        "fm:area.audio"
+      ],
+      "supersedes": null,
+      "supersededBy": null,
+      "chain": "01M8RQKQG0038V1MNY2DE1SQZ8"
+    },
+    "01M8RQKQG0038V1MNY2DE1SQZ9": {
+      "type": "fm:Learning",
+      "status": "proposed",
+      "effectiveStatus": "proposed",
+      "head": true,
+      "writer": "ingest",
+      "source": "central",
+      "file": "ingest.jsonl",
+      "line": 35,
+      "t": "2026-12-01T12:00:00.000Z",
+      "title": "Template engines",
+      "factory": "pawfall",
+      "repo": "bsommers/game-factory",
+      "machine": "game-factory",
+      "tags": [
+        "fm:area.testing",
+        "fm:area.docs"
+      ],
+      "supersedes": null,
+      "supersededBy": null,
+      "chain": "01M8RQKQG0038V1MNY2DE1SQZ9"
+    },
+    "01M8RQKQG0038V1MNY2DE1SQZA": {
+      "type": "fm:Learning",
+      "status": "proposed",
+      "effectiveStatus": "proposed",
+      "head": true,
+      "writer": "ingest",
+      "source": "central",
+      "file": "ingest.jsonl",
+      "line": 36,
+      "t": "2026-12-01T12:00:00.000Z",
+      "title": "factory new <dir> --web --with \"kits=all,libs=3d\" failed",
+      "factory": "super-mamsclub-fighter",
+      "repo": "bsommers/game-factory",
+      "machine": "game-factory",
+      "tags": [
+        "fm:area.testing",
+        "fm:area.tooling"
+      ],
+      "supersedes": null,
+      "supersededBy": null,
+      "chain": "01M8RQKQG0038V1MNY2DE1SQZA"
+    },
+    "01M8RQKQG0038V1MNY2DE1SQZB": {
+      "type": "fm:Learning",
+      "status": "proposed",
+      "effectiveStatus": "proposed",
+      "head": true,
+      "writer": "ingest",
+      "source": "central",
+      "file": "ingest.jsonl",
+      "line": 37,
+      "t": "2026-12-01T12:00:00.000Z",
+      "title": "Meshy exports one animation clip per file",
+      "factory": "super-mamsclub-fighter",
+      "repo": "bsommers/game-factory",
+      "machine": "game-factory",
+      "tags": [
+        "fm:area.assets",
+        "fm:area.release",
+        "fm:stack.meshy"
+      ],
+      "supersedes": null,
+      "supersededBy": null,
+      "chain": "01M8RQKQG0038V1MNY2DE1SQZB"
+    },
+    "01M8RQKQG0038V1MNY2DE1SQZC": {
+      "type": "fm:Pitfall",
+      "status": "proposed",
+      "effectiveStatus": "proposed",
+      "head": true,
+      "writer": "ingest",
+      "source": "central",
+      "file": "ingest.jsonl",
+      "line": 38,
+      "t": "2026-12-01T12:00:00.000Z",
+      "title": "Per-rig euler tables do not transfer",
+      "severity": "medium",
+      "factory": "super-mamsclub-fighter",
+      "repo": "bsommers/game-factory",
+      "machine": "game-factory",
+      "tags": [
+        "fm:area.assets",
+        "fm:stack.blender",
+        "fm:stack.meshy"
+      ],
+      "supersedes": null,
+      "supersededBy": null,
+      "chain": "01M8RQKQG0038V1MNY2DE1SQZC"
+    },
+    "01M8RQKQG0038V1MNY2DE1SQZD": {
+      "type": "fm:Learning",
+      "status": "proposed",
+      "effectiveStatus": "proposed",
+      "head": true,
+      "writer": "ingest",
+      "source": "central",
+      "file": "ingest.jsonl",
+      "line": 39,
+      "t": "2026-12-01T12:00:00.000Z",
+      "title": "Contract first made the sim reusable",
+      "factory": "super-mamsclub-fighter",
+      "repo": "bsommers/game-factory",
+      "machine": "game-factory",
+      "tags": [
+        "fm:area.agents",
+        "fm:area.gameplay.balance"
+      ],
+      "supersedes": null,
+      "supersededBy": null,
+      "chain": "01M8RQKQG0038V1MNY2DE1SQZD"
+    },
+    "01M8RQKQG0038V1MNY2DE1SQZE": {
+      "type": "fm:Learning",
+      "status": "proposed",
+      "effectiveStatus": "proposed",
+      "head": true,
+      "writer": "ingest",
+      "source": "central",
+      "file": "ingest.jsonl",
+      "line": 40,
+      "t": "2026-12-01T12:00:00.000Z",
+      "title": "A contract-first parallel swarm of 5 agents worked",
+      "factory": "super-mamsclub-fighter",
+      "repo": "bsommers/game-factory",
+      "machine": "game-factory",
+      "tags": [
+        "fm:area.agents",
+        "fm:area.assets",
+        "fm:area.testing"
+      ],
+      "supersedes": null,
+      "supersededBy": null,
+      "chain": "01M8RQKQG0038V1MNY2DE1SQZE"
+    }
+  },
+  "sources": [
+    {
+      "id": "central",
+      "repo": null,
+      "records": 40
+    }
+  ]
+}

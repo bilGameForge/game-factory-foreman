@@ -1,0 +1,44 @@
+{
+  "flx": {
+    "consumes": [
+      ".logic"
+    ]
+  },
+  "kind": "fm.machine",
+  "id": "ontologic",
+  "name": "OntoLogic",
+  "class": "tool",
+  "role": "fm:role.format",
+  "summary": "First-order-logic DSL (.logic) compiled to OWL, SHACL, JSON Schema and other targets; optional later target for an FLX core vocab export.",
+  "repo": {
+    "url": "https://github.com/bsommers/OntoLogic",
+    "visibility": "unknown"
+  },
+  "status": "incubating",
+  "capabilities": [
+    {
+      "id": "logic-compile",
+      "summary": "Compile .logic to owl, shacl, jsonschema",
+      "surface": [
+        "cli"
+      ]
+    }
+  ],
+  "interfaces": {
+    "envelope": "none"
+  },
+  "owners": {
+    "primary": "machinist"
+  },
+  "health": [
+    {
+      "id": "manual",
+      "kind": "manual",
+      "description": "Optional; not on the critical path",
+      "cadence": "quarterly"
+    }
+  ],
+  "tags": [
+    "fm:role.format"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "flx": {
+    "consumes": [
+      "Scene IR (from FLX vocab export)"
+    ]
+  },
+  "kind": "fm.machine",
+  "id": "ontology-graph-visualizer",
+  "name": "ontology-graph-visualizer",
+  "class": "repo",
+  "role": "fm:role.visualizer",
+  "summary": "Tiered ontology graph viewer (bfo, middle, domain, instance) with a Scene IR and Turtle export; target of the FLX vocab export.",
+  "repo": {
+    "url": "https://github.com/bsommers/ontology-graph-visualizer",
+    "visibility": "public"
+  },
+  "status": "active",
+  "capabilities": [
+    {
+      "id": "scene-ir",
+      "summary": "Scene IR schemaVersion 1.0.0 with graphs, nodes and edges",
+      "surface": [
+        "file"
+      ]
+    },
+    {
+      "id": "turtle-export",
+      "summary": "Turtle export with the ogv: namespace",
+      "surface": [
+        "file"
+      ]
+    }
+  ],
+  "interfaces": {
+    "envelope": "none"
+  },
+  "dependsOn": [
+    "game-factory-lines"
+  ],
+  "owners": {
+    "primary": "machinist"
+  },
+  "health": [
+    {
+      "id": "manual",
+      "kind": "manual",
+      "description": "FLX-exported Scene IR loads and shows four tiers",
+      "cadence": "per FLX release"
+    }
+  ],
+  "tags": [
+    "fm:role.visualizer"
+  ]
+}

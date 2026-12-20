@@ -1,0 +1,66 @@
+# game-factory-foreman
+
+The shop-floor supervisor of the game factory: **personas** that know how to run it, a **catalog of the machinery** (repos, tools, services, games) they operate, and a **central register** where operations, pitfalls, learnings, improvements, decisions and incidents are recorded for analysis by the people and agents who run the factory and by management.
+
+Records are FLX (`flx/1`) `flx.record` documents, the same data format the pipeline visualizer reads, so activity can be drawn on the factory graph.
+
+Status: 0.1.0, skeleton. The specification is complete ([`SPEC/`](SPEC/README.md)); the register, LEARNINGS ingester, report and CLI work and are tested. HTTP and MCP surfaces, Plane projection and the visualizer overlay are specified but not built (roadmap P4).
+
+## Quick start
+
+Node 20 or newer, no dependencies.
+
+```bash
+npm run verify                          # repository checks + all tests
+alias foreman='node bin/foreman'
+
+foreman personas                        # the six personas
+foreman personas designer --json        # prompts, checklists, authority
+foreman machinery                       # 21 machines: repos, tools, services, games
+
+foreman record pitfall --title "Bundler cannot follow dynamic import" \
+  --body "The shipped bundle booted with missing modules." \
+  --tags area:build,cause:tooling_defect --scope machine=game-factory \
+  --author agent:me:inspector --redact
+foreman list --status proposed
+foreman transition <id> accepted --author human:me
+foreman report --since 7d               # weekly digest (Markdown), --format json for data
+
+foreman ingest learnings ../game-factory/docs/LEARNINGS*.md --dry-run --repo bsommers/game-factory
+```
+
+Every command takes `--json` and returns `{ok, data, error, next}`; exit codes are 0 ok, 1 failed, 2 bad input, 3 not found, 4 conflict ([SPEC/08](SPEC/08-interfaces.md)).
+
+## What is here
+
+| Path | What |
+|---|---|
+| `SPEC/` | the specification: vision, architecture, personas, catalog, register, taxonomies, analyses, ingest, interfaces, integration, test plan, roadmap, decisions, risks |
+| `personas/` | six personas (foreman, designer, machinist, inspector, analyst, manager) as JSON plus generated pages |
+| `machinery/` | one JSON file per machine plus a generated table |
+| `register/` | the shared register: `records/<writer>.jsonl` (see its README) |
+| `vocab/fm.vocab.json` | the `fm` FLX vocabulary pack: areas (including gameplay), causes, stacks, detection, outcomes |
+| `schemas/` | schemas for the foreman-local kinds `fm.persona` and `fm.machine` |
+| `src/` | `register.mjs` (records, lifecycle, index), `ingest/learnings.mjs`, `report.mjs`, `cli.mjs`, helpers |
+| `bin/foreman` | the CLI |
+| `scripts/` | `verify.mjs`, `render-docs.mjs`, `sync-flx.mjs` |
+| `vendor/flx/` | copy of lines' schemas and validator (not synced yet; see its README) |
+| `examples/seed-register/` | dry-run output of the ingester over the existing LEARNINGS files (example only) |
+| `test/` | `node --test` suites |
+
+## Ideas in one minute
+
+- **Append only.** A record is never edited. A change is a new record that supersedes the old one; "superseded" is derived by the index.
+- **Many writers, no coordination.** One file per writer; the index merges them in an order-independent way and reports forks, collisions and bad lines instead of failing.
+- **Personas have authority.** Only an inspector verifies a fix; the analyst proposes but never moves status.
+- **Public-safe by construction.** Records with secrets, personal data, host names or private paths are refused (or rewritten with `--redact`).
+- **The designer owns the game mechanics model** (`.flx/game.json`), and every Offense ability needs a Defense counter or a recorded Decision why not; records can tag `gm:` mechanic concepts.
+- **Reports are pure functions** of the register and an explicit clock (K1 to K8 and M9 to M16, defined in [SPEC/06](SPEC/06-analyses-and-reports.md)).
+
+## Relationship to the other repositories
+
+`game-factory-lines` owns the FLX format and the `gm` mechanics pack; this repository owns the `fm` pack. `game-factory` is the orchestrator whose skills would call the foreman. Proposals for each are in [SPEC/09](SPEC/09-integration.md); nothing here edits another repository.
+
+## License
+
+Apache-2.0, see [LICENSE](LICENSE).

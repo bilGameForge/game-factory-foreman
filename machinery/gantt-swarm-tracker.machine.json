@@ -1,0 +1,80 @@
+{
+  "flx": {
+    "emits": [
+      ".tracker/events/<agent>.jsonl",
+      ".tracker/checks/<name>.json"
+    ],
+    "consumes": [
+      ".tracker/plan.json"
+    ]
+  },
+  "kind": "fm.machine",
+  "id": "gantt-swarm-tracker",
+  "name": "gantt-swarm-tracker",
+  "class": "repo",
+  "role": "fm:role.tracker",
+  "summary": "Origin of the .tracker/ protocol: per-agent append-only event files, checks and a plan, with an SSE dashboard.",
+  "repo": {
+    "url": "https://github.com/bsommers/gantt-swarm-tracker",
+    "visibility": "public"
+  },
+  "status": "active",
+  "languages": [
+    "javascript"
+  ],
+  "capabilities": [
+    {
+      "id": "track",
+      "summary": "Append agent state events and checks",
+      "surface": [
+        "cli"
+      ]
+    },
+    {
+      "id": "swarm-plan",
+      "summary": "Generate prompts and plan.json from SWARM.md",
+      "surface": [
+        "cli"
+      ]
+    },
+    {
+      "id": "dashboard",
+      "summary": "SSE dashboard server on port 4780",
+      "surface": [
+        "http",
+        "web"
+      ]
+    }
+  ],
+  "interfaces": {
+    "entry": "bin/track.mjs",
+    "envelope": "none",
+    "exitCodes": "0 ok"
+  },
+  "owners": {
+    "primary": "foreman",
+    "secondary": [
+      "machinist"
+    ]
+  },
+  "health": [
+    {
+      "id": "healthz",
+      "kind": "command",
+      "description": "Dashboard answers its health route",
+      "check": "GET /healthz",
+      "target": "ok",
+      "cadence": "during swarms"
+    }
+  ],
+  "pitfalls": [
+    {
+      "ref": "learnings:docs/LEARNINGS-DUMB-BUNNY.md",
+      "note": "prose source; ingest with foreman ingest learnings"
+    }
+  ],
+  "tags": [
+    "fm:role.tracker",
+    "fm:stack.node"
+  ]
+}

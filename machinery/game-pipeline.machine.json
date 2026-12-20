@@ -1,0 +1,97 @@
+{
+  "flx": {
+    "emits": [
+      "gp:*",
+      "build/events.jsonl",
+      "build/ledger.jsonl"
+    ],
+    "consumes": [
+      "pipeline.yaml"
+    ]
+  },
+  "kind": "fm.machine",
+  "id": "game-pipeline",
+  "name": "game-pipeline",
+  "class": "repo",
+  "role": "fm:role.generator",
+  "summary": "Builds game assets from reference art and a YAML manifest: staged DAG, content-hash caching, priced paid steps, fake/offline/real modes.",
+  "repo": {
+    "url": "https://github.com/bsommers/game-pipeline",
+    "visibility": "unknown"
+  },
+  "status": "active",
+  "languages": [
+    "python"
+  ],
+  "capabilities": [
+    {
+      "id": "nodes",
+      "summary": "List node types, providers and params",
+      "surface": [
+        "cli"
+      ]
+    },
+    {
+      "id": "plan",
+      "summary": "Free plan and cost preview of a run",
+      "surface": [
+        "cli"
+      ]
+    },
+    {
+      "id": "run",
+      "summary": "Run stages in dependency order with caching",
+      "surface": [
+        "cli"
+      ]
+    },
+    {
+      "id": "inventory",
+      "summary": "Cached/stale/pending/blocked/disabled per stage",
+      "surface": [
+        "cli"
+      ]
+    }
+  ],
+  "interfaces": {
+    "envelope": "factory",
+    "exitCodes": "0 ok, 1 failed, 2 bad input, 3 not found, 4 conflict"
+  },
+  "dependsOn": [
+    "game-factory"
+  ],
+  "owners": {
+    "primary": "machinist",
+    "secondary": [
+      "foreman"
+    ]
+  },
+  "health": [
+    {
+      "id": "plan",
+      "kind": "command",
+      "description": "Plan of the worked example resolves without network",
+      "check": "uv run game-pipeline plan --real pipeline.yaml",
+      "target": "no BLOCKED stages unexpected",
+      "cadence": "per change"
+    },
+    {
+      "id": "ledger",
+      "kind": "file",
+      "description": "Cost ledger rows are appended per paid stage",
+      "check": "build/ledger.jsonl",
+      "target": "sum under max_cost_usd",
+      "cadence": "per run"
+    }
+  ],
+  "pitfalls": [
+    {
+      "ref": "learnings:docs/LEARNINGS.md",
+      "note": "prose source; ingest with foreman ingest learnings"
+    }
+  ],
+  "tags": [
+    "fm:role.generator",
+    "fm:stack.python"
+  ]
+}

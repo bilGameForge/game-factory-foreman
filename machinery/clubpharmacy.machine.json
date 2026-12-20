@@ -1,0 +1,56 @@
+{
+  "flx": {
+    "emits": [
+      "flx.event (via adapters)",
+      "flx.record (.flx/records)"
+    ]
+  },
+  "kind": "fm.machine",
+  "id": "clubpharmacy",
+  "name": "Mams Club: Ned the Pharmacist",
+  "class": "product",
+  "role": "fm:role.product",
+  "summary": "2.5D brawler on a zero-dependency web stack; origin of the brawler25d genre.",
+  "repo": {
+    "url": "https://github.com/bsommers/clubpharmacy",
+    "visibility": "public"
+  },
+  "status": "active",
+  "capabilities": [
+    {
+      "id": "play",
+      "summary": "Playable build of the game",
+      "surface": [
+        "web"
+      ]
+    }
+  ],
+  "dependsOn": [
+    "game-factory"
+  ],
+  "owners": {
+    "primary": "designer",
+    "secondary": [
+      "inspector"
+    ]
+  },
+  "health": [
+    {
+      "id": "gate",
+      "kind": "manual",
+      "description": "Run the game's own test gate and smoke the shipped artifact (see its AGENTS.md)",
+      "target": "green",
+      "cadence": "per release"
+    }
+  ],
+  "pitfalls": [
+    {
+      "ref": "learnings:docs/LEARNINGS-CLUBPHARMACY.md",
+      "note": "prose source; ingest with foreman ingest learnings"
+    }
+  ],
+  "tags": [
+    "fm:role.product",
+    "fm:stack.web"
+  ]
+}

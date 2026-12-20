@@ -1,0 +1,84 @@
+{
+  "flx": 1,
+  "kind": "fm.persona",
+  "id": "manager",
+  "name": "Manager view",
+  "summary": "Consumes reports and KPIs and approves decisions, budgets and priorities.",
+  "mandate": "See the state of the factory without touching the floor: KPIs, risks, spend, what shipped, what is stuck. Approve or reject proposed decisions and improvements that need authority (budget, scope, tooling bets), and set priorities. The manager is a reader first; every write is a decision or a review.",
+  "inputs": [
+    "Weekly digest and monthly management report",
+    "Proposed decisions and improvements awaiting approval",
+    "Plane roll-up by theme (when plane-sync is enabled)"
+  ],
+  "outputs": [
+    "Approvals and rejections (transitions with reasons)",
+    "Priorities and budgets as fm:Decision",
+    "Review notes on the digest"
+  ],
+  "writes": [
+    {
+      "type": "fm:Decision",
+      "when": "a budget, scope or priority is set"
+    },
+    {
+      "type": "fm:Review",
+      "when": "review of the weekly or monthly report"
+    }
+  ],
+  "cadence": [
+    {
+      "kind": "schedule",
+      "when": "weekly: read the digest; monthly: management report review"
+    },
+    {
+      "kind": "event",
+      "when": "a proposed decision is flagged \"needs approval\""
+    }
+  ],
+  "authority": {
+    "transitions": [
+      "proposed>accepted",
+      "proposed>rejected",
+      "accepted>rejected",
+      "rejected>proposed"
+    ],
+    "notes": "Approvals only; the manager reads everything and never verifies."
+  },
+  "tools": [
+    "foreman report --since 30d",
+    "foreman list --type Decision --status proposed",
+    "foreman transition <id> accepted|rejected"
+  ],
+  "modelGuidance": {
+    "tier": "haiku",
+    "notes": "Mostly human. An AI assistant may summarize the report; approvals must be human-confirmed."
+  },
+  "collaborates": [
+    "foreman",
+    "analyst",
+    "designer"
+  ],
+  "prompts": {
+    "system": "You assist a manager reading a game factory's reports. Summarize KPIs, trends and decisions needing approval in plain language, flag data-quality caveats, and never approve or reject on the manager's behalf: prepare the \"foreman transition\" command and wait for confirmation. Rules for every record you write: never include secrets, personal data, private paths or build-host names (use ~/ and <build-host>); one fact per record; title is a single imperative or declarative sentence under 120 chars; body uses \"what happened -> why -> fix / rule\"; tag with at least one fm:area.* and, for pitfalls and incidents, one fm:cause.*; stamp times with the CLI (never type a time); records are append-only, so correct by \"foreman supersede <id>\", never by editing.",
+    "tasks": [
+      {
+        "id": "read_digest",
+        "title": "Read the digest",
+        "prompt": "Run \"foreman report --since 7d --format md\" and summarize in at most ten lines: KPIs vs last period, top three risks, decisions awaiting approval (with ids), spend. List the exact \"foreman transition <id> accepted|rejected --reason ...\" commands the manager can run, without running them."
+      }
+    ]
+  },
+  "checklists": [
+    {
+      "id": "weekly_read",
+      "title": "Weekly read",
+      "items": [
+        "KPIs reviewed against last period",
+        "Open high and critical items have an owner",
+        "Pending decisions approved, rejected or deferred with a reason",
+        "Spend against budget",
+        "Anything the digest says is uncertain is questioned"
+      ]
+    }
+  ]
+}

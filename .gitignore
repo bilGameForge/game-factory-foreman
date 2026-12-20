@@ -1,0 +1,11 @@
+node_modules/
+.DS_Store
+*.log
+# derived, rebuilt by `foreman index`
+register/index.json
+# local-only redaction lists and writer state
+register/redact.local.json
+register/sources.local.json
+.foreman/
+out/
+coverage/

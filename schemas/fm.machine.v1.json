@@ -1,0 +1,102 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://bsommers.github.io/game-factory-foreman/schemas/fm.machine.v1.json",
+  "title": "Foreman machine catalog entry (flx/1 extension document kind fm.machine)",
+  "description": "One repo, tool, service or product of the game factory. Public GitHub URLs only; never local paths or host names.",
+  "type": "object",
+  "required": ["flx", "kind", "id", "name", "class", "role", "summary", "repo", "status", "owners"],
+  "additionalProperties": false,
+  "patternProperties": { "^x_[a-z0-9_]{1,64}$": {} },
+  "properties": {
+    "flx": { "const": 1 },
+    "kind": { "const": "fm.machine" },
+    "id": { "type": "string", "pattern": "^[a-z][a-z0-9_.-]{0,127}$" },
+    "name": { "type": "string", "minLength": 1, "maxLength": 120 },
+    "class": { "enum": ["repo", "tool", "service", "product"] },
+    "role": { "type": "string", "pattern": "^fm:role\\.[a-z_]+$" },
+    "summary": { "type": "string", "minLength": 1, "maxLength": 500 },
+    "repo": {
+      "type": "object",
+      "required": ["url", "visibility"],
+      "additionalProperties": false,
+      "properties": {
+        "url": { "type": "string", "pattern": "^https://github\\.com/bsommers/[A-Za-z0-9._-]+$" },
+        "visibility": { "enum": ["public", "private", "unpublished", "unknown"] },
+        "defaultBranch": { "type": "string", "maxLength": 64 }
+      }
+    },
+    "status": { "enum": ["active", "incubating", "deprecated", "archived"] },
+    "languages": { "type": "array", "items": { "type": "string", "maxLength": 32 } },
+    "capabilities": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "summary"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z][a-z0-9_.-]{0,63}$" },
+          "summary": { "type": "string", "maxLength": 300 },
+          "surface": { "type": "array", "items": { "enum": ["cli", "http", "mcp", "lib", "file", "web"] }, "uniqueItems": true }
+        }
+      }
+    },
+    "interfaces": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "entry": { "type": "string", "maxLength": 200 },
+        "envelope": { "enum": ["factory", "bare", "none"] },
+        "exitCodes": { "type": "string", "maxLength": 200 }
+      }
+    },
+    "flx": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "emits": { "type": "array", "items": { "type": "string", "maxLength": 128 } },
+        "consumes": { "type": "array", "items": { "type": "string", "maxLength": 128 } },
+        "adapter": { "type": "string", "maxLength": 200 }
+      }
+    },
+    "dependsOn": { "type": "array", "items": { "type": "string", "pattern": "^[a-z][a-z0-9_.-]{0,127}$" }, "uniqueItems": true },
+    "owners": {
+      "type": "object",
+      "required": ["primary"],
+      "additionalProperties": false,
+      "properties": {
+        "primary": { "enum": ["foreman", "designer", "machinist", "inspector", "analyst", "manager"] },
+        "secondary": { "type": "array", "items": { "enum": ["foreman", "designer", "machinist", "inspector", "analyst", "manager"] }, "uniqueItems": true }
+      }
+    },
+    "health": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "kind", "description"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z][a-z0-9_.-]{0,63}$" },
+          "kind": { "enum": ["command", "file", "metric", "manual"] },
+          "description": { "type": "string", "maxLength": 300 },
+          "check": { "type": "string", "maxLength": 300 },
+          "target": { "type": "string", "maxLength": 200 },
+          "cadence": { "type": "string", "maxLength": 64 }
+        }
+      }
+    },
+    "pitfalls": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["ref"],
+        "additionalProperties": false,
+        "properties": {
+          "ref": { "type": "string", "maxLength": 300 },
+          "note": { "type": "string", "maxLength": 300 }
+        }
+      }
+    },
+    "docs": { "type": "array", "items": { "type": "string", "pattern": "^https://\\S+$" } },
+    "tags": { "type": "array", "items": { "type": "string", "pattern": "^[a-z][a-z0-9]{1,15}:[A-Za-z][A-Za-z0-9_.-]{0,127}$" } }
+  }
+}

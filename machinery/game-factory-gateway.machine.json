@@ -1,0 +1,83 @@
+{
+  "flx": {
+    "emits": [
+      "flx.event"
+    ],
+    "consumes": [
+      "flx.factory",
+      "fm:Pitfall (policy hints, planned)"
+    ]
+  },
+  "kind": "fm.machine",
+  "id": "game-factory-gateway",
+  "name": "game-factory-gateway",
+  "class": "service",
+  "role": "fm:role.gateway",
+  "summary": "Pipeline manager that acts like an API gateway for factory subsystems: service registry, envelope and exit-code normalisation, routing, policy and cross-subsystem job orchestration over an FLX factory graph.",
+  "repo": {
+    "url": "https://github.com/bsommers/game-factory-gateway",
+    "visibility": "unpublished"
+  },
+  "status": "incubating",
+  "languages": [
+    "javascript"
+  ],
+  "capabilities": [
+    {
+      "id": "route",
+      "summary": "Route calls to subsystems with normalised envelopes",
+      "surface": [
+        "cli",
+        "http",
+        "mcp"
+      ]
+    },
+    {
+      "id": "policy",
+      "summary": "Risk classes, cost caps, budgets and approvals",
+      "surface": [
+        "cli",
+        "http"
+      ]
+    },
+    {
+      "id": "orchestrate",
+      "summary": "Run cross-subsystem jobs over a factory graph",
+      "surface": [
+        "cli",
+        "http"
+      ]
+    }
+  ],
+  "interfaces": {
+    "envelope": "factory",
+    "exitCodes": "0 ok, 1 failed, 2 bad input, 3 not found, 4 conflict"
+  },
+  "dependsOn": [
+    "game-factory",
+    "game-pipeline",
+    "audio-build-subsys",
+    "ai-audio-pipeline",
+    "game-factory-lines"
+  ],
+  "owners": {
+    "primary": "foreman",
+    "secondary": [
+      "machinist"
+    ]
+  },
+  "health": [
+    {
+      "id": "verify",
+      "kind": "command",
+      "description": "Repo verify gate",
+      "check": "npm run verify",
+      "target": "exit 0",
+      "cadence": "per change"
+    }
+  ],
+  "tags": [
+    "fm:role.gateway",
+    "fm:stack.node"
+  ]
+}

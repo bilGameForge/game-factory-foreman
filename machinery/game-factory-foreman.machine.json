@@ -1,0 +1,90 @@
+{
+  "flx": {
+    "emits": [
+      "flx.record"
+    ],
+    "consumes": [
+      "flx.record",
+      "docs/LEARNINGS*.md"
+    ]
+  },
+  "kind": "fm.machine",
+  "id": "game-factory-foreman",
+  "name": "game-factory-foreman",
+  "class": "repo",
+  "role": "fm:role.register",
+  "summary": "This repo: personas, machinery catalog and the central register of operations, pitfalls, learnings, improvements, decisions and incidents; analyses and management reports.",
+  "repo": {
+    "url": "https://github.com/bsommers/game-factory-foreman",
+    "visibility": "unpublished"
+  },
+  "status": "incubating",
+  "languages": [
+    "javascript"
+  ],
+  "capabilities": [
+    {
+      "id": "record",
+      "summary": "Append a validated flx.record",
+      "surface": [
+        "cli"
+      ]
+    },
+    {
+      "id": "index",
+      "summary": "Aggregate sources, resolve supersedes chains, build the index",
+      "surface": [
+        "cli"
+      ]
+    },
+    {
+      "id": "report",
+      "summary": "Weekly digest and management KPIs",
+      "surface": [
+        "cli"
+      ]
+    },
+    {
+      "id": "ingest-learnings",
+      "summary": "Parse docs/LEARNINGS*.md into proposed records",
+      "surface": [
+        "cli"
+      ]
+    }
+  ],
+  "interfaces": {
+    "envelope": "factory",
+    "exitCodes": "0 ok, 1 failed, 2 bad input, 3 not found, 4 conflict"
+  },
+  "dependsOn": [
+    "game-factory-lines"
+  ],
+  "owners": {
+    "primary": "analyst",
+    "secondary": [
+      "machinist"
+    ]
+  },
+  "health": [
+    {
+      "id": "verify",
+      "kind": "command",
+      "description": "Repo verify gate",
+      "check": "npm run verify",
+      "target": "exit 0",
+      "cadence": "per change"
+    },
+    {
+      "id": "index",
+      "kind": "command",
+      "description": "Register index builds with no error diagnostics",
+      "check": "foreman index --json",
+      "target": "no level=error",
+      "cadence": "daily"
+    }
+  ],
+  "tags": [
+    "fm:role.register",
+    "fm:stack.node"
+  ]
+}

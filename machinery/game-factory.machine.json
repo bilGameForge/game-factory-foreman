@@ -1,0 +1,108 @@
+{
+  "flx": {
+    "emits": [
+      "gf:*",
+      "flx.event (planned)"
+    ],
+    "consumes": [
+      "fm:Pitfall",
+      "fm:Learning"
+    ]
+  },
+  "kind": "fm.machine",
+  "id": "game-factory",
+  "name": "game-factory",
+  "class": "repo",
+  "role": "fm:role.orchestrator",
+  "summary": "Capability registry with CLI, HTTP, MCP and generated clients; scaffolds games, kits, skills, swarm planning and the factory docs (docs/LEARNINGS*.md).",
+  "repo": {
+    "url": "https://github.com/bsommers/game-factory",
+    "visibility": "public"
+  },
+  "status": "active",
+  "languages": [
+    "javascript"
+  ],
+  "capabilities": [
+    {
+      "id": "capabilities",
+      "summary": "One registry served as CLI, HTTP, MCP and import",
+      "surface": [
+        "cli",
+        "http",
+        "mcp",
+        "lib"
+      ]
+    },
+    {
+      "id": "guide-route",
+      "summary": "Route a goal to skills, capabilities and model tiers",
+      "surface": [
+        "cli",
+        "mcp"
+      ]
+    },
+    {
+      "id": "swarm-plan",
+      "summary": "Generate swarm prompts and .tracker/plan.json",
+      "surface": [
+        "cli"
+      ]
+    },
+    {
+      "id": "skills",
+      "summary": "skills/INDEX.json with 48 skills",
+      "surface": [
+        "file"
+      ]
+    }
+  ],
+  "interfaces": {
+    "envelope": "factory",
+    "exitCodes": "0 ok, 1 failed, 2 bad input, 3 not found, 4 conflict"
+  },
+  "dependsOn": [
+    "gantt-swarm-tracker"
+  ],
+  "owners": {
+    "primary": "machinist",
+    "secondary": [
+      "foreman"
+    ]
+  },
+  "health": [
+    {
+      "id": "tests",
+      "kind": "command",
+      "description": "Fast test suite passes",
+      "check": "npm test",
+      "target": "exit 0",
+      "cadence": "every change"
+    },
+    {
+      "id": "bootstrap",
+      "kind": "command",
+      "description": "Bootstrap smoke test of the registry",
+      "check": "scripts/bootstrap.sh --json",
+      "target": "ok true",
+      "cadence": "weekly"
+    }
+  ],
+  "pitfalls": [
+    {
+      "ref": "learnings:docs/LEARNINGS.md",
+      "note": "prose source; ingest with foreman ingest learnings"
+    },
+    {
+      "ref": "learnings:docs/LEARNINGS-CATXZZON.md",
+      "note": "prose source; ingest with foreman ingest learnings"
+    },
+    {
+      "ref": "learnings:docs/LEARNINGS-SUPER-MAMSCLUB-FIGHTER.md",
+      "note": "prose source; ingest with foreman ingest learnings"
+    }
+  ],
+  "tags": [
+    "fm:role.orchestrator"
+  ]
+}

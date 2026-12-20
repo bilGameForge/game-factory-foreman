@@ -1,0 +1,82 @@
+{
+  "flx": {
+    "emits": [
+      "flx.state"
+    ],
+    "consumes": [
+      "flx.event",
+      "flx.record",
+      "flx.factory"
+    ]
+  },
+  "kind": "fm.machine",
+  "id": "game-factory-lines",
+  "name": "game-factory-lines",
+  "class": "repo",
+  "role": "fm:role.format",
+  "summary": "Owns the FLX format (flx/1): vocab packs, factory graph, events, records and state projection; validator CLI, adapters and the factory-line visualizer.",
+  "repo": {
+    "url": "https://github.com/bsommers/game-factory-lines",
+    "visibility": "unpublished"
+  },
+  "status": "incubating",
+  "languages": [
+    "javascript"
+  ],
+  "capabilities": [
+    {
+      "id": "validate",
+      "summary": "Validate FLX documents and streams",
+      "surface": [
+        "cli",
+        "lib"
+      ]
+    },
+    {
+      "id": "adapters",
+      "summary": "Convert tracker, pipeline and audio output to FLX",
+      "surface": [
+        "cli"
+      ]
+    },
+    {
+      "id": "visualizer",
+      "summary": "Factory lines per game, live",
+      "surface": [
+        "web"
+      ]
+    },
+    {
+      "id": "game-coverage",
+      "summary": "flx game coverage: mechanics model (flx.game) gaps per game",
+      "surface": [
+        "cli"
+      ]
+    }
+  ],
+  "interfaces": {
+    "envelope": "factory",
+    "exitCodes": "0 ok, 1 failed, 2 bad input, 3 not found, 4 conflict"
+  },
+  "owners": {
+    "primary": "machinist",
+    "secondary": [
+      "foreman"
+    ]
+  },
+  "health": [
+    {
+      "id": "verify",
+      "kind": "command",
+      "description": "Repo verify gate",
+      "check": "npm run verify",
+      "target": "exit 0",
+      "cadence": "per change"
+    }
+  ],
+  "tags": [
+    "fm:role.format",
+    "fm:role.visualizer",
+    "fm:stack.node"
+  ]
+}

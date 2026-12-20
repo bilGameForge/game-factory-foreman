@@ -1,0 +1,80 @@
+{
+  "flx": {
+    "emits": [
+      "plane work items and comments"
+    ],
+    "consumes": [
+      "fm:Incident",
+      "fm:Improvement (proposed integration)"
+    ]
+  },
+  "kind": "fm.machine",
+  "id": "plane-sync",
+  "name": "plane-sync",
+  "class": "repo",
+  "role": "fm:role.pm",
+  "summary": "Keeps a self-hosted Plane project-management instance in sync with git, agent and GitHub activity using idempotent external ids.",
+  "repo": {
+    "url": "https://github.com/bsommers/plane-sync",
+    "visibility": "private"
+  },
+  "status": "active",
+  "languages": [
+    "python"
+  ],
+  "capabilities": [
+    {
+      "id": "event",
+      "summary": "Log a commit or agent event as a Plane comment",
+      "surface": [
+        "cli"
+      ]
+    },
+    {
+      "id": "create-task",
+      "summary": "Create a task with external_id <repo>:agent-task:<key>",
+      "surface": [
+        "cli"
+      ]
+    },
+    {
+      "id": "gh-poll",
+      "summary": "Poll GitHub issues and PRs into Plane every 8 hours",
+      "surface": [
+        "cli"
+      ]
+    },
+    {
+      "id": "themes",
+      "summary": "taxonomy/themes.json maps repos to themes",
+      "surface": [
+        "file"
+      ]
+    }
+  ],
+  "interfaces": {
+    "entry": "integration/plane_sync.py",
+    "envelope": "none",
+    "exitCodes": "hook commands always exit 0"
+  },
+  "owners": {
+    "primary": "manager",
+    "secondary": [
+      "foreman"
+    ]
+  },
+  "health": [
+    {
+      "id": "tests",
+      "kind": "command",
+      "description": "Test suite with a fake Plane",
+      "check": "python3 -m pytest",
+      "target": "exit 0",
+      "cadence": "per change"
+    }
+  ],
+  "tags": [
+    "fm:role.pm",
+    "fm:stack.python"
+  ]
+}
