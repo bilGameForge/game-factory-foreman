@@ -12,7 +12,7 @@ export const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 export const VENDOR = join(ROOT, 'vendor', 'flx');
 export const DEFAULT_FROM = resolve(ROOT, '..', 'game-factory-lines');
 // What is vendored: every schema, the core vocab pack, and the zero-dep helpers the validator needs.
-export const INCLUDE = { dirs: [['schemas', /\.(json|jsonld)$/]], files: ['vocab/flx.vocab.json', 'src/schema.mjs', 'src/ulid.mjs', 'src/semver.mjs', 'src/vocab.mjs'] };
+export const INCLUDE = { dirs: [['schemas', /\.(json|jsonld)$/]], files: ['vocab/flx.vocab.json', 'vocab/gm.vocab.json', 'src/schema.mjs', 'src/ulid.mjs', 'src/semver.mjs', 'src/vocab.mjs'] };
 
 const sha = (b) => createHash('sha256').update(b).digest('hex');
 
