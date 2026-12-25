@@ -85,3 +85,15 @@ Part of the game factory family: [game-factory](https://github.com/bsommers/game
 ## License
 
 Apache-2.0, see [LICENSE](LICENSE).
+
+<!-- game-factory-handbook:start -->
+## Game toolchain
+
+From the parent of both checkouts, use the [handbook bootstrap](https://github.com/bsommers/game-factory-handbook/tree/HEAD/bootstrap) with Node 20+ to check this repository offline.
+
+`node game-factory-handbook/scripts/bootstrap.mjs status --repo game-factory-foreman`
+
+Inside this checkout, follow these steps.
+
+Inspect the six personas with `node bin/foreman personas`. Foreman records decisions and incidents in an append-only FLX register.
+<!-- game-factory-handbook:end -->

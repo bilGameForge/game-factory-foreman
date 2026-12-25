@@ -46,3 +46,15 @@ Run `npm run verify` before every commit; it must pass. Tests need no network. P
 - Test ids (`REC-`, `LIF-`, `SUP-`, `MW-`, `ING-`, `RPT-`, `CLI-`, `CAT-`, `SYN-`, `FLX-`) are part of the test plan; keep them unique and listed in `SPEC/10-test-plan.md`.
 - Errors are `ForemanError(code, message, {details, next, exit})`; exit codes 0 ok, 1 failed, 2 bad input, 3 not found, 4 conflict.
 - Commit locally with a clear message. Do not push or create repositories unless asked.
+
+<!-- game-factory-handbook:start -->
+## Game toolchain
+
+From the parent of both checkouts, use the [handbook bootstrap](https://github.com/bsommers/game-factory-handbook/tree/HEAD/bootstrap) with Node 20+ to check this repository offline.
+
+`node game-factory-handbook/scripts/bootstrap.mjs status --repo game-factory-foreman`
+
+Inside this checkout, follow these steps.
+
+Inspect the six personas with `node bin/foreman personas`. Foreman records decisions and incidents in an append-only FLX register.
+<!-- game-factory-handbook:end -->
