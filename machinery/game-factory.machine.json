@@ -6,7 +6,8 @@
     ],
     "consumes": [
       "fm:Pitfall",
-      "fm:Learning"
+      "fm:Learning",
+      "flx.event"
     ]
   },
   "kind": "fm.machine",
@@ -51,9 +52,26 @@
     },
     {
       "id": "skills",
-      "summary": "skills/INDEX.json with 48 skills",
+      "summary": "Factory skills indexed in skills/INDEX.json",
       "surface": [
         "file"
+      ]
+    },
+    {
+      "id": "console",
+      "summary": "bin/gf reads design/project.json and recent FLX events, checks target budgets and previews emulator launches.",
+      "surface": [
+        "cli"
+      ]
+    },
+    {
+      "id": "design-validate",
+      "summary": "design.validate checks project plans and ontology references.",
+      "surface": [
+        "cli",
+        "http",
+        "mcp",
+        "lib"
       ]
     }
   ],
@@ -86,6 +104,14 @@
       "check": "scripts/bootstrap.sh --json",
       "target": "ok true",
       "cadence": "weekly"
+    },
+    {
+      "id": "console-example",
+      "kind": "command",
+      "description": "Validate the sample project without running a builder",
+      "check": "node bin/gf design validate --project examples/console --json",
+      "target": "ok true",
+      "cadence": "every change"
     }
   ],
   "pitfalls": [

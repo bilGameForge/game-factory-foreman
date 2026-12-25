@@ -58,3 +58,7 @@ Run `npm run verify` before every commit; it must pass. Tests need no network. P
 - Test ids (`REC-`, `LIF-`, `SUP-`, `MW-`, `ING-`, `RPT-`, `CLI-`, `CAT-`, `SYN-`, `FLX-`) are part of the test plan; keep them unique and listed in `SPEC/10-test-plan.md`.
 - Errors are `ForemanError(code, message, {details, next, exit})`; exit codes 0 ok, 1 failed, 2 bad input, 3 not found, 4 conflict.
 - Commit locally with a clear message. Do not push or create repositories unless asked.
+
+## Console handoff
+
+Use the game's design/project.json to identify intended work. Check the Factory Console snapshot against the full FLX projection before dispatch. A design task is not a completed build. Record an explicit designer review of target controls, level flow and narrative acceptance.
