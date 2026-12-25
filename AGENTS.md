@@ -1,16 +1,18 @@
 # AGENTS.md
 
-Instructions for agents working in this repository. Human-oriented overview: [README.md](README.md). Specification: [SPEC/](SPEC/README.md).
+> **Bootstrap first.** Before using Game Factory tools in any game, read the [Game Factory Handbook](https://github.com/bilGameForge/game-factory-handbook#readme) and its [agent instructions](https://github.com/bilGameForge/game-factory-handbook/blob/main/AGENTS.md). Use its catalog to select tools, then follow the local setup instructions.
 
 <!-- game-skills:start -->
 ## Game skills: everything stays coordinated
 
-This applies to people and AI agents alike. Skills for this game factory live in [game-skills](https://github.com/bsommers/game-skills). Planned skill: `record-game-learnings`, built on the register here.
+This applies to people and AI agents alike. Skills for this game factory live in [game-skills](https://github.com/bilGameForge/game-skills). Planned skill: `record-game-learnings`, built on the register here.
 
-When you change a command, flag, format, paid behaviour or workflow here, update the skills that describe it in [game-skills](https://github.com/bsommers/game-skills) and this repo's [handbook](https://github.com/bsommers/game-factory-handbook) page in the same working session. If you cannot, write "game-skills update needed" or "Handbook update needed" in your pull request or checkpoint.
+When you change a command, flag, format, paid behaviour or workflow here, update the skills that describe it in [game-skills](https://github.com/bilGameForge/game-skills) and this repo's [handbook](https://github.com/bilGameForge/game-factory-handbook) page in the same working session. If you cannot, write "game-skills update needed" or "Handbook update needed" in your pull request or checkpoint.
 
-Check the [skill catalog](https://github.com/bsommers/game-skills/blob/HEAD/docs/CATALOG.md) before writing a new skill. New game skills go in game-skills, not here.
+Check the [skill catalog](https://github.com/bilGameForge/game-skills/blob/HEAD/docs/CATALOG.md) before writing a new skill. New game skills go in game-skills, not here.
 <!-- game-skills:end -->
+
+Instructions for agents working in this repository. Human-oriented overview: [README.md](README.md). Specification: [SPEC/](SPEC/README.md).
 
 ## Commands
 
@@ -26,7 +28,7 @@ Run `npm run verify` before every commit; it must pass. Tests need no network. P
 ## Rules that are easy to break
 
 1. **No private material, ever.** No build-host names, machine names, home directories, LAN addresses, emails or tokens in any file, including tests, examples and docs. Use `../<sibling>` relative paths in examples. Site-specific names are supplied at run time through `FOREMAN_REDACT_HOSTS` and `FOREMAN_REDACT_PATHS` and are never written down. `verify` scans everything and will fail.
-2. **Public GitHub URLs only** (`https://github.com/bsommers/<name>`) in `machinery/`.
+2. **Public GitHub URLs only** (`https://github.com/bilGameForge/<name>` or `https://github.com/bsommers/<name>`) in `machinery/`.
 3. **Do not edit sibling repositories** (`../game-factory`, `../game-factory-lines`, `../game-factory-gateway`, and so on). Proposals go in `SPEC/09-integration.md`.
 4. **The register is append only.** Code must never rewrite or delete a record line. Changes are superseding records. `superseded` is never written.
 5. **Keep payloads under `x_fm`.** The `flx.record` shape allows no other custom top-level fields.

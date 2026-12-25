@@ -11,7 +11,7 @@
   "role": "fm:role.generator",
   "summary": "Game audio generation with Lyria, loop crossfading, frame-locked stem verification and non-destructive Godot 4 wiring; one dispatcher behind CLI, MCP and Python.",
   "repo": {
-    "url": "https://github.com/bsommers/ai-audio-pipeline",
+    "url": "https://github.com/bilGameForge/ai-audio-pipeline",
     "visibility": "public"
   },
   "status": "active",

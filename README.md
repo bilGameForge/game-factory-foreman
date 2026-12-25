@@ -2,6 +2,18 @@
 
 # game-factory-foreman
 
+> **Bootstrap first.** Before using Game Factory tools in any game, read the [Game Factory Handbook](https://github.com/bilGameForge/game-factory-handbook#readme) and its [agent instructions](https://github.com/bilGameForge/game-factory-handbook/blob/main/AGENTS.md). Use its catalog to select tools, then follow the local setup instructions.
+
+<!-- game-skills:start -->
+## Game skills: everything stays coordinated
+
+This applies to people and AI agents alike. Skills for this game factory live in [game-skills](https://github.com/bilGameForge/game-skills). Planned skill: `record-game-learnings`, built on the register here.
+
+When you change a command, flag, format, paid behaviour or workflow here, update the skills that describe it in [game-skills](https://github.com/bilGameForge/game-skills) and this repo's [handbook](https://github.com/bilGameForge/game-factory-handbook) page in the same working session. If you cannot, write "game-skills update needed" or "Handbook update needed" in your pull request or checkpoint.
+
+Check the [skill catalog](https://github.com/bilGameForge/game-skills/blob/HEAD/docs/CATALOG.md) before writing a new skill. New game skills go in game-skills, not here.
+<!-- game-skills:end -->
+
 The shop-floor supervisor of the game factory: **personas** that know how to run it, a **catalog of the machinery** (repos, tools, services, games) they operate, and a **central register** where operations, pitfalls, learnings, improvements, decisions and incidents are recorded for analysis by the people and agents who run the factory and by management.
 
 Records are FLX (`flx/1`) `flx.record` documents, the same data format the pipeline visualizer reads, so activity can be drawn on the factory graph.
@@ -11,16 +23,6 @@ Status: 0.1.0, skeleton. The specification is complete ([`SPEC/`](SPEC/README.md
 ![Personas, handoffs and the register](docs/diagrams/personas/03_persona_handoffs.png)
 
 *Six personas read and write one append-only register. The full set of figures is in the [diagram gallery](docs/diagrams/README.md).*
-
-<!-- game-skills:start -->
-## Game skills: everything stays coordinated
-
-This applies to people and AI agents alike. Skills for this game factory live in [game-skills](https://github.com/bsommers/game-skills). Planned skill: `record-game-learnings`, built on the register here.
-
-When you change a command, flag, format, paid behaviour or workflow here, update the skills that describe it in [game-skills](https://github.com/bsommers/game-skills) and this repo's [handbook](https://github.com/bsommers/game-factory-handbook) page in the same working session. If you cannot, write "game-skills update needed" or "Handbook update needed" in your pull request or checkpoint.
-
-Check the [skill catalog](https://github.com/bsommers/game-skills/blob/HEAD/docs/CATALOG.md) before writing a new skill. New game skills go in game-skills, not here.
-<!-- game-skills:end -->
 
 ## Getting Started
 
@@ -42,7 +44,7 @@ foreman list --status proposed
 foreman transition <id> accepted --author human:me
 foreman report --since 7d               # weekly digest (Markdown), --format json for data
 
-foreman ingest learnings ../game-factory/docs/LEARNINGS*.md --dry-run --repo bsommers/game-factory
+foreman ingest learnings ../game-factory/docs/LEARNINGS*.md --dry-run --repo bilGameForge/game-factory
 ```
 
 Every command takes `--json` and returns `{ok, data, error, next}`; exit codes are 0 ok, 1 failed, 2 bad input, 3 not found, 4 conflict ([SPEC/08](SPEC/08-interfaces.md)).
@@ -88,7 +90,7 @@ Every command takes `--json` and returns `{ok, data, error, next}`; exit codes a
 
 ## Relationship to the other repositories
 
-Part of the game factory family: [game-factory](https://github.com/bsommers/game-factory) (orchestrator), [game-factory-lines](https://github.com/bsommers/game-factory-lines) (FLX format), [game-factory-gateway](https://github.com/bsommers/game-factory-gateway) (mesh router) and [game-factory-handbook](https://github.com/bsommers/game-factory-handbook) (the handbook for all of them).
+Part of the game factory family: [game-factory](https://github.com/bilGameForge/game-factory) (orchestrator), [game-factory-lines](https://github.com/bilGameForge/game-factory-lines) (FLX format), [game-factory-gateway](https://github.com/bilGameForge/game-factory-gateway) (mesh router) and [game-factory-handbook](https://github.com/bilGameForge/game-factory-handbook) (the handbook for all of them).
 
 `game-factory-lines` owns the FLX format and the `gm` mechanics pack; this repository owns the `fm` pack. `game-factory` is the orchestrator whose skills would call the foreman. Proposals for each are in [SPEC/09](SPEC/09-integration.md); nothing here edits another repository.
 

@@ -5,7 +5,7 @@
 The foreman is a command-line tool plus a directory of JSON Lines. You need Node.js 20 or newer and git; nothing else.
 
 ```bash
-git clone https://github.com/bsommers/game-factory-foreman.git
+git clone https://github.com/bilGameForge/game-factory-foreman.git
 cd game-factory-foreman
 node --version          # v20 or later
 npm run verify          # expect: verify: ok ... and fail 0

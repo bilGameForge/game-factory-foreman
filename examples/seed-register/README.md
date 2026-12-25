@@ -13,7 +13,7 @@ Reproduce (adjust the path to a checkout of `game-factory`):
 ```bash
 foreman ingest learnings ../game-factory/docs/LEARNINGS*.md --dry-run \
   --out examples/seed-register/records/ingest.jsonl \
-  --repo bsommers/game-factory --root ../game-factory/ --per-file 5 --now 2026-12-01T12:00:00.000Z
+  --repo bilGameForge/game-factory --root ../game-factory/ --per-file 5 --now 2026-12-01T12:00:00.000Z
 foreman index  --register examples/seed-register --records-dir examples/seed-register/records \
   --out examples/seed-register/index.json --now 2026-12-08T12:00:00.000Z
 foreman report --register examples/seed-register --records-dir examples/seed-register/records \
