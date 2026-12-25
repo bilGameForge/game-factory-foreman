@@ -16,7 +16,7 @@
   "role": "fm:role.format",
   "summary": "Owns the FLX format (flx/1): vocab packs, factory graph, events, records and state projection; validator CLI, adapters and the factory-line visualizer.",
   "repo": {
-    "url": "https://github.com/bsommers/game-factory-lines",
+    "url": "https://github.com/bilGameForge/game-factory-lines",
     "visibility": "unpublished"
   },
   "status": "incubating",

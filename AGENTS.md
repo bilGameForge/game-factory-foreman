@@ -18,7 +18,7 @@ Run `npm run verify` before every commit; it must pass. Tests need no network. P
 ## Rules that are easy to break
 
 1. **No private material, ever.** No build-host names, machine names, home directories, LAN addresses, emails or tokens in any file, including tests, examples and docs. Use `../<sibling>` relative paths in examples. Site-specific names are supplied at run time through `FOREMAN_REDACT_HOSTS` and `FOREMAN_REDACT_PATHS` and are never written down. `verify` scans everything and will fail.
-2. **Public GitHub URLs only** (`https://github.com/bsommers/<name>`) in `machinery/`.
+2. **Public GitHub URLs only** (`https://github.com/bilGameForge/<name>` or `https://github.com/bsommers/<name>`) in `machinery/`.
 3. **Do not edit sibling repositories** (`../game-factory`, `../game-factory-lines`, `../game-factory-gateway`, and so on). Proposals go in `SPEC/09-integration.md`.
 4. **The register is append only.** Code must never rewrite or delete a record line. Changes are superseding records. `superseded` is never written.
 5. **Keep payloads under `x_fm`.** The `flx.record` shape allows no other custom top-level fields.

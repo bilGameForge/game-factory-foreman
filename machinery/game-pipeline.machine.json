@@ -16,7 +16,7 @@
   "role": "fm:role.generator",
   "summary": "Builds game assets from reference art and a YAML manifest: staged DAG, content-hash caching, priced paid steps, fake/offline/real modes.",
   "repo": {
-    "url": "https://github.com/bsommers/game-pipeline",
+    "url": "https://github.com/bilGameForge/game-pipeline",
     "visibility": "unknown"
   },
   "status": "active",

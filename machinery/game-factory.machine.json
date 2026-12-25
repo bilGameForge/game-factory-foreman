@@ -16,7 +16,7 @@
   "role": "fm:role.orchestrator",
   "summary": "Capability registry with CLI, HTTP, MCP and generated clients; scaffolds games, kits, skills, swarm planning and the factory docs (docs/LEARNINGS*.md).",
   "repo": {
-    "url": "https://github.com/bsommers/game-factory",
+    "url": "https://github.com/bilGameForge/game-factory",
     "visibility": "public"
   },
   "status": "active",
