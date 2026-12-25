@@ -130,7 +130,7 @@ The third run adds nothing: each entry's provenance key is already in the regist
 ## Preview ingest of the real game-factory files
 
 ```bash
-foreman ingest learnings ../game-factory/docs/LEARNINGS*.md --dry-run --repo bsommers/game-factory
+foreman ingest learnings ../game-factory/docs/LEARNINGS*.md --dry-run --repo bilGameForge/game-factory
 ```
 
 ```text
