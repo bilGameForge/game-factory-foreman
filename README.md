@@ -4,6 +4,16 @@
 
 > **Bootstrap first.** Before using Game Factory tools in any game, read the [Game Factory Handbook](https://github.com/bilGameForge/game-factory-handbook#readme) and its [agent instructions](https://github.com/bilGameForge/game-factory-handbook/blob/main/AGENTS.md). Use its catalog to select tools, then follow the local setup instructions.
 
+<!-- game-skills:start -->
+## Game skills: everything stays coordinated
+
+This applies to people and AI agents alike. Skills for this game factory live in [game-skills](https://github.com/bilGameForge/game-skills). Planned skill: `record-game-learnings`, built on the register here.
+
+When you change a command, flag, format, paid behaviour or workflow here, update the skills that describe it in [game-skills](https://github.com/bilGameForge/game-skills) and this repo's [handbook](https://github.com/bilGameForge/game-factory-handbook) page in the same working session. If you cannot, write "game-skills update needed" or "Handbook update needed" in your pull request or checkpoint.
+
+Check the [skill catalog](https://github.com/bilGameForge/game-skills/blob/HEAD/docs/CATALOG.md) before writing a new skill. New game skills go in game-skills, not here.
+<!-- game-skills:end -->
+
 The shop-floor supervisor of the game factory: **personas** that know how to run it, a **catalog of the machinery** (repos, tools, services, games) they operate, and a **central register** where operations, pitfalls, learnings, improvements, decisions and incidents are recorded for analysis by the people and agents who run the factory and by management.
 
 Records are FLX (`flx/1`) `flx.record` documents, the same data format the pipeline visualizer reads, so activity can be drawn on the factory graph.
