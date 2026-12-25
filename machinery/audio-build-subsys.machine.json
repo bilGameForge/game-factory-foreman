@@ -16,7 +16,7 @@
   "role": "fm:role.generator",
   "summary": "Music, sound effects and speech from a TOML manifest via Lyria, Gemini TTS and procedural providers; priced plans, lock file and provenance sidecars.",
   "repo": {
-    "url": "https://github.com/bsommers/audio-build-subsys",
+    "url": "https://github.com/bilGameForge/audio-build-subsys",
     "visibility": "public"
   },
   "status": "active",

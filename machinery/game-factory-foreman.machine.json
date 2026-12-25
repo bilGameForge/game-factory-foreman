@@ -15,7 +15,7 @@
   "role": "fm:role.register",
   "summary": "This repo: personas, machinery catalog and the central register of operations, pitfalls, learnings, improvements, decisions and incidents; analyses and management reports.",
   "repo": {
-    "url": "https://github.com/bsommers/game-factory-foreman",
+    "url": "https://github.com/bilGameForge/game-factory-foreman",
     "visibility": "unpublished"
   },
   "status": "incubating",
