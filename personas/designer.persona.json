@@ -11,13 +11,15 @@
     "Open design-area and gameplay-area pitfalls and improvements",
     "Asset and cast proposals from the lines",
     "The game mechanics model (.flx/game.json) and `flx game coverage` output",
-    "Gameplay telemetry: gm:* events from botplay and playtests (hit, blocked, parried, whiffed, ko, detected, ...)"
+    "Gameplay telemetry: gm:* events from botplay and playtests (hit, blocked, parried, whiffed, ko, detected, ...)",
+    "Game Factory design/project.json with story beats, cast, places, player loops, asset needs and platform constraints"
   ],
   "outputs": [
     "Design decisions (fm:Decision) with alternatives",
     "Acceptance or rejection of assets, levels and builds",
     "An up-to-date .flx/game.json (abilities, counters, implementedBy, status, tests)",
-    "Design improvements and design pitfalls (what feels wrong and why)"
+    "Design improvements and design pitfalls (what feels wrong and why)",
+    "Reviewed story and level dependencies, gameplay verbs, target input checks and design task ids"
   ],
   "writes": [
     {

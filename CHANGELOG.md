@@ -3,6 +3,7 @@
 All notable changes to this project are documented here. Format: Keep a Changelog; versions follow SemVer.
 
 ## [Unreleased]
+- Connect Designer and Foreman handoffs to the Game Factory Console and refresh the mechanics vocabulary.
 ### Docs
 - Full documentation suite: `docs/` (index, getting started, purpose, architecture, running, how-to, seven-chapter user manual, diagram gallery).
 - Nine diagrams-as-code figures under `docs/diagrams/` (system context, architecture, persona handoffs, record lifecycle, ingest pipeline, report flow, vendoring, transition sequence, multi-writer merge) with `render.sh`.

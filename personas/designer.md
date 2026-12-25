@@ -15,6 +15,7 @@ Decide what the game should be and feel like, and accept or reject what the line
 - Asset and cast proposals from the lines
 - The game mechanics model (.flx/game.json) and `flx game coverage` output
 - Gameplay telemetry: gm:* events from botplay and playtests (hit, blocked, parried, whiffed, ko, detected, ...)
+- Game Factory design/project.json with story beats, cast, places, player loops, asset needs and platform constraints
 
 ## Outputs
 
@@ -22,6 +23,7 @@ Decide what the game should be and feel like, and accept or reject what the line
 - Acceptance or rejection of assets, levels and builds
 - An up-to-date .flx/game.json (abilities, counters, implementedBy, status, tests)
 - Design improvements and design pitfalls (what feels wrong and why)
+- Reviewed story and level dependencies, gameplay verbs, target input checks and design task ids
 
 ## Records it writes
 
