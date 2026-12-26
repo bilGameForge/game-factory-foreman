@@ -20,7 +20,7 @@
       "required": ["url", "visibility"],
       "additionalProperties": false,
       "properties": {
-        "url": { "type": "string", "pattern": "^https://github\\.com/bsommers/[A-Za-z0-9._-]+$" },
+        "url": { "type": "string", "pattern": "^https://github\\.com/(?:bsommers|bilGameForge)/[A-Za-z0-9._-]+$" },
         "visibility": { "enum": ["public", "private", "unpublished", "unknown"] },
         "defaultBranch": { "type": "string", "maxLength": 64 }
       }

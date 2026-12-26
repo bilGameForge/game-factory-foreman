@@ -13,6 +13,7 @@ Keep every active game moving through its factory lines within budget. Decide wh
 - Open incidents, accepted pitfalls and in-progress improvements from the register
 - Budgets and caps (cost per run, usage windows, concurrency cap of 4 agents)
 - Weekly digest from the Analyst
+- Game Factory Console (bin/gf status), including missing inputs, target byte gates and recent station events
 
 ## Outputs
 
@@ -20,6 +21,7 @@ Keep every active game moving through its factory lines within budget. Decide wh
 - Operation and Incident records
 - Gate decisions (pass, hold, waive with reason)
 - Hand-off notes (docs/CHECKPOINT.md)
+- Owner and next action for each blocked design task. Confirm full FLX state before retrying. A budget warning needs review and an over-budget artifact blocks launch.
 
 ## Records it writes
 

@@ -51,7 +51,7 @@ Score of 2 or more is `fm:Pitfall`; otherwise `fm:Learning`. The score is stored
 ## Output record
 
 ```json
-{"flx":1,"kind":"flx.record","id":"<ULID>","t":"<now>","type":"fm:Pitfall","title":"...","body":"...","author":{"kind":"service","id":"foreman-ingest","persona":"analyst"},"factory":"catxzzon","scope":{"repo":"bsommers/game-factory","machine":"game-factory"},"tags":["fm:area.build","fm:stack.node"],"severity":"medium","status":"proposed","evidence":["https://github.com/bsommers/game-factory/blob/main/docs/LEARNINGS-CATXZZON.md#section-slug"],"x_fm":{"needsReview":true,"provenance":{"key":"...","file":"docs/LEARNINGS-CATXZZON.md","heading":"...","line":12,"sha256":"<file hash>","parser":"learnings/1","form":"A","classifierScore":5}}}
+{"flx":1,"kind":"flx.record","id":"<ULID>","t":"<now>","type":"fm:Pitfall","title":"...","body":"...","author":{"kind":"service","id":"foreman-ingest","persona":"analyst"},"factory":"catxzzon","scope":{"repo":"bilGameForge/game-factory","machine":"game-factory"},"tags":["fm:area.build","fm:stack.node"],"severity":"medium","status":"proposed","evidence":["https://github.com/bilGameForge/game-factory/blob/main/docs/LEARNINGS-CATXZZON.md#section-slug"],"x_fm":{"needsReview":true,"provenance":{"key":"...","file":"docs/LEARNINGS-CATXZZON.md","heading":"...","line":12,"sha256":"<file hash>","parser":"learnings/1","form":"A","classifierScore":5}}}
 ```
 
 - `factory` comes from the file name `LEARNINGS-<GAME>.md` (lowercased, non-alphanumerics to `-`) or `--factory`.

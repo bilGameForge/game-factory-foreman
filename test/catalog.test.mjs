@@ -28,7 +28,7 @@ test('CAT-04 the machinery graph is closed, has unique ids and public repo URLs 
   const { items } = loadMachines();
   const ids = items.map((m) => m.id);
   assert.equal(new Set(ids).size, ids.length);
-  for (const m of items) { for (const d of m.dependsOn || []) assert.ok(ids.includes(d), `${m.id} -> ${d}`); assert.match(m.repo.url, /^https:\/\/github\.com\/bsommers\/[A-Za-z0-9._-]+$/, m.id); }
+  for (const m of items) { for (const d of m.dependsOn || []) assert.ok(ids.includes(d), `${m.id} -> ${d}`); assert.match(m.repo.url, /^https:\/\/github\.com\/(?:bsommers|bilGameForge)\/[A-Za-z0-9._-]+$/, m.id); }
   for (const must of ['game-factory', 'game-factory-lines', 'game-factory-foreman', 'game-factory-gateway', 'plane-sync']) assert.ok(ids.includes(must), must);
 });
 

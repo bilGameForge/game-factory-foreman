@@ -7,7 +7,7 @@
 Games keep prose notes in `docs/LEARNINGS*.md`. The ingester converts their sections and bullets into draft Pitfall and Learning records so that history is not lost.
 
 ```bash
-foreman ingest learnings ../game-factory/docs/LEARNINGS*.md --dry-run --repo bsommers/game-factory
+foreman ingest learnings ../game-factory/docs/LEARNINGS*.md --dry-run --repo bilGameForge/game-factory
 ```
 
 ```text

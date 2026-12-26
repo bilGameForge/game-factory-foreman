@@ -25,7 +25,7 @@ Everything in this document is a **proposal** for another repository unless it s
    - `adopt-persona`: load a persona's system prompt and checklist by id.
    - `track-game-mechanics`: when a mechanic is added, changed or cut, update `.flx/game.json`, run `mechanics.check`, resolve every `OFFENSE_NO_COUNTER` by adding a counter or recording a Decision, and record the change (the designer's `update_game_model` task, 02).
 4. **Gates.** The foreman persona's floor-walk checklist maps to existing gates; a failed `mechanics.check --strict` blocks a game's release gate. This is configuration in game-factory, not code in the foreman.
-5. **LEARNINGS.** `docs/LEARNINGS*.md` stay as human-written sources. A CI step runs `foreman ingest learnings docs/LEARNINGS*.md --repo bsommers/game-factory --dry-run` and posts the count of new drafts; humans review them in the register, not in the markdown.
+5. **LEARNINGS.** `docs/LEARNINGS*.md` stay as human-written sources. A CI step runs `foreman ingest learnings docs/LEARNINGS*.md --repo bilGameForge/game-factory --dry-run` and posts the count of new drafts; humans review them in the register, not in the markdown.
 6. **Tracker.** `.tracker/` runs and swarm plans are operations. A small adapter appends an `fm:Operation` per run with `fm:outcome.*` and a link to the run id (below, "gantt-swarm-tracker").
 
 ## game-factory-gateway

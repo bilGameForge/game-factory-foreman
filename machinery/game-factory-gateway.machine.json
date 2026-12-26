@@ -15,7 +15,7 @@
   "role": "fm:role.gateway",
   "summary": "Pipeline manager that acts like an API gateway for factory subsystems: service registry, envelope and exit-code normalisation, routing, policy and cross-subsystem job orchestration over an FLX factory graph.",
   "repo": {
-    "url": "https://github.com/bsommers/game-factory-gateway",
+    "url": "https://github.com/bilGameForge/game-factory-gateway",
     "visibility": "unpublished"
   },
   "status": "incubating",

@@ -17,7 +17,7 @@ Optional, only for the docs tooling: `uv` and a checkout of [diagrams-as-code](h
 ## Install
 
 ```bash
-git clone https://github.com/bsommers/game-factory-foreman.git
+git clone https://github.com/bilGameForge/game-factory-foreman.git
 cd game-factory-foreman
 alias foreman='node bin/foreman'     # or call: node bin/foreman <command>
 ```

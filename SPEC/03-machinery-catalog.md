@@ -19,7 +19,7 @@
 | `class` | `repo`, `tool`, `service`, `product` | yes | what sort of thing it is; a game is a `product` |
 | `role` | `fm:role.*` concept | yes | orchestrator, generator, builder, tracker, visualizer, gateway, register, format, pm, product |
 | `summary` | string, up to 500 | yes | one or two sentences |
-| `repo` | `{url, visibility, defaultBranch?}` | yes | `url` is a public GitHub URL under `github.com/bsommers/<name>`; `visibility` is `public`, `private`, `unpublished` or `unknown` |
+| `repo` | `{url, visibility, defaultBranch?}` | yes | `url` is a GitHub URL under `github.com/bilGameForge/<name>` or `github.com/bsommers/<name>`; `visibility` is `public`, `private`, `unpublished` or `unknown` |
 | `status` | `active`, `incubating`, `deprecated`, `archived` | yes | lifecycle of the machine |
 | `owners` | `{primary, secondary[]?}` | yes | persona ids that answer for it |
 | `languages` | string[] | no | main implementation languages |
