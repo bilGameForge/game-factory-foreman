@@ -66,7 +66,7 @@ Use the game's design/project.json to identify intended work. Check the Factory 
 <!-- game-factory-handbook:start -->
 ## Game toolchain
 
-From the parent of both checkouts, use the [handbook bootstrap](https://github.com/bilGameForge/game-factory-handbook/tree/docs/game-bootstrap/bootstrap) with Node 20+ to check this repository offline.
+From the parent of both checkouts, use the [handbook bootstrap](https://github.com/bilGameForge/game-factory-handbook/tree/main/bootstrap) with Node 20+ to check this repository offline.
 
 `node game-factory-handbook/scripts/bootstrap.mjs status --repo game-factory-foreman`
 
