@@ -1,6 +1,6 @@
 {
   "source": "game-factory-lines",
-  "commit": "eefa805879cb158cebee00e766bba80a8ab0fb1e",
+  "commit": "e1d1c2339a4ccacc10e0c57d84321756325a72e6",
   "files": {
     "schemas/flx.context.jsonld": "5cbb5268f50a9990f0e31e33ae01ff318dfed689f898375c80998b41a0b32951",
     "schemas/flx.event.v1.json": "e40cd099fdc95c69b798ae3df357c26d0a3c41f3f909cb456ab7ffda3931c5c2",
@@ -11,7 +11,7 @@
     "schemas/flx.state.v1.json": "89074d36a2a7dc653fd964907b8c43defa3c5ac4bdca80103d23b502faf126d5",
     "schemas/flx.vocab.v1.json": "66a8a080d4188282983c2c11d2e18078da6fea61f6593a2682d1cf7aa18c00f0",
     "vocab/flx.vocab.json": "0027c3a91a5a5787263720620da17a588f027e63a65db2382d3ca42b1217935d",
-    "vocab/gm.vocab.json": "8c65337850e0edcb49c81230a951bfefba99d503c559ef880ed13a99d5630e35",
+    "vocab/gm.vocab.json": "6b134ad1852f139b3d6257ff243359841619fd9cad275d18411e6a5772260fff",
     "src/schema.mjs": "74e0db526c034ef3b12ada4bd89d83e6d208d802d8cb37e5eb1843d9d2402b68",
     "src/ulid.mjs": "3722e79fff37d7b4f405801489802089e3010b2c453e69fea7b2120a5994245b",
     "src/semver.mjs": "814b6565eebe2d60a0324ab0516fe06d5bf497ddb9f7561b6b35e1d300d9e19b",
