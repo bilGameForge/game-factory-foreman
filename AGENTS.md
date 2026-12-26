@@ -62,3 +62,15 @@ Run `npm run verify` before every commit; it must pass. Tests need no network. P
 ## Console handoff
 
 Use the game's design/project.json to identify intended work. Check the Factory Console snapshot against the full FLX projection before dispatch. A design task is not a completed build. Record an explicit designer review of target controls, level flow and narrative acceptance.
+
+<!-- game-factory-handbook:start -->
+## Game toolchain
+
+From the parent of both checkouts, use the [handbook bootstrap](https://github.com/bilGameForge/game-factory-handbook/tree/main/bootstrap) with Node 20+ to check this repository offline.
+
+`node game-factory-handbook/scripts/bootstrap.mjs status --repo game-factory-foreman`
+
+Inside this checkout, follow these steps.
+
+Inspect the six personas with `node bin/foreman personas`. Foreman records decisions and incidents in an append-only FLX register.
+<!-- game-factory-handbook:end -->
