@@ -3,6 +3,7 @@
 All notable changes to this project are documented here. Format: Keep a Changelog; versions follow SemVer.
 
 ## [Unreleased]
+- Refresh the vendored gm vocabulary to 1.2.0 (scenes, backdrops, hazards, danger pacing).
 - Connect Designer and Foreman handoffs to the Game Factory Console and refresh the mechanics vocabulary.
 ### Docs
 - Full documentation suite: `docs/` (index, getting started, purpose, architecture, running, how-to, seven-chapter user manual, diagram gallery).
