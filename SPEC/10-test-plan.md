@@ -19,7 +19,7 @@ The id prefix names the area; every id below exists as a test with that title pr
 | ING-01 to ING-16 | `test/ingest.test.mjs` | LEARNINGS parser: Form A, bullets, CRLF/BOM/comments/setext/fences, nesting, skip lists, heading paths, classification, tagging, redaction, provenance and idempotency, caps, empty and oversized input, factory from file name, lists; plus the real corpus when present |
 | RPT-01 to RPT-13 | `test/report.test.mjs` | K1 to K8, M9 to M12 and M16 formulas against hand-computed fixtures; determinism; empty register; half-open window; chain views |
 | CLI-01 to CLI-13 | `test/cli.test.mjs` | envelopes and exit codes 0/1/2/3/4 for every command, list filters, ingest dry-run and idempotency, index determinism, report formats, validate, catalogs, help, redaction, a real spawn of `bin/foreman` |
-| CAT-01 to CAT-06 | `test/catalog.test.mjs` | schemas, persona set and authority, designer/analyst mechanics content, closed machinery graph and public URLs, no private material, generated docs fresh |
+| CAT-01 to CAT-07 | `test/catalog.test.mjs` | schemas, persona set and authority, designer/analyst mechanics content, closed machinery graph and public URLs, no private material, generated docs fresh, persona archetypes agree with the vocabulary |
 | SYN-01 to SYN-04 | `test/sync.test.mjs` | vendor sync, manifest, drift kinds, missing source, never-synced strict and lax |
 | FLX-01 to FLX-04 | `test/flx.test.mjs` | conformance against `../game-factory-lines`: every record type and ingested records validate with lines' own validator; the `fm` pack builds a registry with lines' packs; `gm` terms exist |
 

@@ -3,6 +3,8 @@
 
 Mines the register for trends and proposes improvements; produces the reports.
 
+Archetype: **analyst** ([what that means](../SPEC/02-personas.md#archetypes)).
+
 ## Mandate
 
 Turn the register into insight. Compute the defined metrics (recurrence, time-to-fix, improvement adoption, incident cost, review latency), find recurring pitfalls and expensive incident classes, check data quality of the register itself, and publish the weekly digest. Propose improvements with evidence; never decide them.

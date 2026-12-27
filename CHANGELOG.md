@@ -3,6 +3,7 @@
 All notable changes to this project are documented here. Format: Keep a Changelog; versions follow SemVer.
 
 ## [Unreleased]
+- Persona archetypes: seven duties that every factory has, as `fm:archetype.*` concepts (fm 1.3.0) and an optional `archetype` field on personas. Authority is unchanged.
 - Refresh the vendored gm vocabulary to 1.2.0 (scenes, backdrops, hazards, danger pacing).
 - Connect Designer and Foreman handoffs to the Game Factory Console and refresh the mechanics vocabulary.
 ### Docs

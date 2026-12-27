@@ -6,7 +6,7 @@ Everything in this document is a **proposal** for another repository unless it s
 
 | Need | Proposal |
 |---|---|
-| The `fm` vocabulary | Replace lines' bundled stub `vocab/fm.vocab.json` (v1.0.0) with the foreman's v1.2.0 pack. It is a superset: same prefix, same scheme ids and concept ids. Lines' tests that count `fm` concepts need updating. |
+| The `fm` vocabulary | Replace lines' bundled stub `vocab/fm.vocab.json` (v1.0.0) with the foreman's v1.3.0 pack. It is a superset: same prefix, same scheme ids and concept ids. Lines' tests that count `fm` concepts need updating. |
 | Foreman-local kinds | Optionally adopt `fm.persona`, `fm.machine`, `fm.index`, `fm.report` as FLX kinds, or leave them foreman-local (ADR-04). |
 | Vendoring | The foreman copies schemas and the validator from lines with `scripts/sync-flx.mjs` and checks drift with `--check` (roadmap P1). Lines needs only to keep `schemas/`, `vocab/flx.vocab.json` and `src/{schema,ulid,semver,vocab}.mjs` stable. |
 | `flx.record` | No change. The foreman fits inside the existing shape (payload under `x_fm`). A future `x_fm` convention or a `data` field would be welcome but is not required. |

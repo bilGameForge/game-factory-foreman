@@ -4,7 +4,7 @@
   "id": "fm",
   "title": "Foreman (fm) vocabulary pack",
   "description": "Record types, taxonomies (areas, root causes, stacks, detection, outcomes, personas, roles) and status mappings for the game factory foreman and its central register. Tags are CURIEs of the form fm:<scheme>.<concept>, for example fm:area.build or fm:cause.env_drift.",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "prefix": "fm",
   "iri": "https://bsommers.github.io/game-factory-foreman/vocab/fm#",
   "extends": [
@@ -787,6 +787,49 @@
       ]
     },
     {
+      "id": "Archetype",
+      "label": "Persona archetype",
+      "description": "Kinds of duty that recur in every factory, whatever it makes. A factory names its own personas under them.",
+      "closed": true,
+      "concepts": [
+        {
+          "id": "archetype.owner",
+          "label": "Owner",
+          "definition": "Decides what is worth making and gives the approvals that commit money, reputation or anything that cannot be undone. A person."
+        },
+        {
+          "id": "archetype.director",
+          "label": "Director",
+          "definition": "Decides what the product is and whether what the lines yield is good enough to be it."
+        },
+        {
+          "id": "archetype.supervisor",
+          "label": "Supervisor",
+          "definition": "Decides what runs next, holds the gates and the budget, and records what happened."
+        },
+        {
+          "id": "archetype.maker",
+          "label": "Maker",
+          "definition": "Produces one part of the product at a station."
+        },
+        {
+          "id": "archetype.inspector",
+          "label": "Inspector",
+          "definition": "Checks work that someone else made, against what was asked for."
+        },
+        {
+          "id": "archetype.analyst",
+          "label": "Analyst",
+          "definition": "Finds what recurs in the records and proposes changes without deciding them."
+        },
+        {
+          "id": "archetype.toolmaker",
+          "label": "Toolmaker",
+          "definition": "Keeps the tools working and turns repeated effort into tools."
+        }
+      ]
+    },
+    {
       "id": "Persona",
       "label": "Persona",
       "description": "Roles on the factory floor.",
@@ -795,31 +838,49 @@
         {
           "id": "persona.foreman",
           "label": "Foreman",
+          "broader": [
+            "fm:archetype.supervisor"
+          ],
           "definition": "Runs the floor: dispatches work, watches lines, enforces gates."
         },
         {
           "id": "persona.designer",
           "label": "Designer",
+          "broader": [
+            "fm:archetype.director"
+          ],
           "definition": "Owns game, level and art direction and acceptance."
         },
         {
           "id": "persona.machinist",
           "label": "Machinist / Toolsmith",
+          "broader": [
+            "fm:archetype.toolmaker"
+          ],
           "definition": "Maintains the machinery and turns repeated pain into tools."
         },
         {
           "id": "persona.inspector",
           "label": "Inspector / QA",
+          "broader": [
+            "fm:archetype.inspector"
+          ],
           "definition": "Checks, regressions and pitfalls; verifies fixes."
         },
         {
           "id": "persona.analyst",
           "label": "Analyst",
+          "broader": [
+            "fm:archetype.analyst"
+          ],
           "definition": "Mines the register for trends and proposes improvements."
         },
         {
           "id": "persona.manager",
           "label": "Manager",
+          "broader": [
+            "fm:archetype.owner"
+          ],
           "definition": "Consumes reports and approves decisions."
         }
       ]

@@ -3,6 +3,8 @@
 
 Owns game, level and art direction; makes design decisions and gives acceptance.
 
+Archetype: **director** ([what that means](../SPEC/02-personas.md#archetypes)).
+
 ## Mandate
 
 Decide what the game should be and feel like, and accept or reject what the lines produce against that intent. Own genre, mechanics, difficulty, level layout, art style and audio mood. Own the mechanics model of each game, the `flx.game` document (.flx/game.json): which abilities exist (gm:ActionType concepts such as gm:parry), how they counter each other, how they are implemented, tested and tuned, and whether they are idea, designed, implemented, tested, tuned or cut. Record every design decision with its alternatives and give explicit acceptance (or rejection with reasons) to cast, levels, art and audio, because agents cannot judge feel, sound or taste.
