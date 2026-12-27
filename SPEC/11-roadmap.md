@@ -4,7 +4,7 @@ Phases are ordered by value and risk. Each has exit criteria that can be checked
 
 ## P0: Skeleton (done in this repository)
 
-Scope: specification (this directory); personas (6) and machinery catalog (21 entries) as validated JSON with generated pages; the `fm` vocabulary pack v1.2.0 including the gameplay area; the register library, lifecycle, redaction, index and report; the LEARNINGS ingester; the `foreman` CLI; `scripts/sync-flx.mjs`, `scripts/render-docs.mjs`, `scripts/verify.mjs`; the seed example.
+Scope: specification (this directory); personas (6) and machinery catalog (21 entries) as validated JSON with generated pages; the `fm` vocabulary pack v1.3.0 including the gameplay area; the register library, lifecycle, redaction, index and report; the LEARNINGS ingester; the `foreman` CLI; `scripts/sync-flx.mjs`, `scripts/render-docs.mjs`, `scripts/verify.mjs`; the seed example.
 
 Exit criteria:
 

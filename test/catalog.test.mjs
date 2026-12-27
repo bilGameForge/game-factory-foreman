@@ -1,10 +1,12 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
 import { loadPersonas, loadMachines } from '../src/catalog.mjs';
 import { AUTHORITY, PERSONAS } from '../src/lifecycle.mjs';
 import { targets } from '../scripts/render-docs.mjs';
 import { redact } from '../src/util.mjs';
+import { ROOT } from '../src/taxonomy.mjs';
 
 test('CAT-01 personas and machinery validate against their schemas with no problems', () => {
   assert.deepEqual(loadPersonas().problems, []);
@@ -38,4 +40,16 @@ test('CAT-05 no catalog file carries private paths, hosts or secrets', () => {
 
 test('CAT-06 generated persona pages and the machinery README are fresh', () => {
   for (const [file, text] of targets()) assert.equal(readFileSync(file, 'utf8'), text, file);
+});
+
+test('CAT-07 every persona states its archetype, the vocabulary agrees, and only maker is held by no persona', () => {
+  const vocab = JSON.parse(readFileSync(join(ROOT, 'vocab/fm.vocab.json'), 'utf8'));
+  const scheme = (id) => vocab.schemes.find((s) => s.id === id).concepts;
+  const broader = Object.fromEntries(scheme('Persona').map((c) => [c.id.replace('persona.', ''), c.broader]));
+  const held = new Set();
+  for (const p of loadPersonas().items) {
+    assert.deepEqual(broader[p.id], [`fm:archetype.${p.archetype}`], p.id);
+    held.add(`archetype.${p.archetype}`);
+  }
+  assert.deepEqual(scheme('Archetype').map((c) => c.id).filter((id) => !held.has(id)), ['archetype.maker']);
 });

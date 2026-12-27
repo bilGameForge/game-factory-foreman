@@ -10,7 +10,7 @@ export function renderPersona(p) {
   return `<!-- generated from ${p.id}.persona.json by scripts/render-docs.mjs; edit the JSON -->
 # ${p.name}
 
-${p.summary}
+${p.summary}${p.archetype ? `\n\nArchetype: **${p.archetype}** ([what that means](../SPEC/02-personas.md#archetypes)).` : ''}
 
 ## Mandate
 

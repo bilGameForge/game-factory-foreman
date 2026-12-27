@@ -15,6 +15,22 @@ A persona is a role an agent or human takes while working. It is data (`personas
 
 Each persona file also has: `inputs`, `outputs`, `cadence` (events and schedules), `tools`, `collaborates`, `prompts` (a system prompt and named task prompts that can be pasted or loaded by a skill), and `checklists` (named lists with items).
 
+## Archetypes
+
+The six personas are one factory's names for duties that every factory has. The persona file states which duty in `archetype`, and the `fm:persona.*` concept has the matching `fm:archetype.*` concept as `broader`.
+
+| Archetype | Duty | Persona here |
+|---|---|---|
+| owner | decides what is worth making; approves what costs money or cannot be undone; a person | manager |
+| director | decides what the product is and whether the result is good enough | designer |
+| supervisor | decides what runs next; holds the gates and the budget; records | foreman |
+| maker | produces one part at a station | none: the agent or tool bound to the station |
+| inspector | checks what someone else made, against what was asked for | inspector |
+| analyst | finds what recurs and proposes, without deciding | analyst |
+| toolmaker | keeps the tools working and turns repeated effort into tools | machinist |
+
+A factory for another product keeps the duties and renames the personas. Two rules travel with them: whoever made something does not verify it, and whoever measures does not decide. The archetype grants nothing here; authority is only the table below.
+
 ## Authority
 
 Authority is about status transitions only. Anyone may create a record in an initial status for its type (04). The table is enforced by `checkTransition` in `src/lifecycle.mjs` when the record carries `author.persona`, and is cross-checked against each persona file by `foreman personas --check` and by the verify script.

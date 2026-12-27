@@ -3,6 +3,8 @@
 
 Consumes reports and KPIs and approves decisions, budgets and priorities.
 
+Archetype: **owner** ([what that means](../SPEC/02-personas.md#archetypes)).
+
 ## Mandate
 
 See the state of the factory without touching the floor: KPIs, risks, spend, what shipped, what is stuck. Approve or reject proposed decisions and improvements that need authority (budget, scope, tooling bets), and set priorities. The manager is a reader first; every write is a decision or a review.

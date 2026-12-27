@@ -2,7 +2,7 @@
 
 The foreman's controlled vocabulary is an FLX vocabulary pack, `vocab/fm.vocab.json` (kind `flx.vocab`, prefix `fm`, extends the core `flx` pack). Records reference its concepts by CURIE in `tags`, for example `fm:area.build`. The pack is validated against lines' `buildRegistry` with no issues (test FLX-03).
 
-Ownership: `game-factory-foreman` owns the `fm` pack. `game-factory-lines` currently bundles a smaller stub `fm` pack (v1.0.0, same prefix); the foreman pack (v1.2.0) is a strict superset of it (same scheme ids, same concept ids), and lines should replace the stub with this file (ADR-05, 09). The `gm` (game mechanics) pack is owned by lines; the foreman only references it.
+Ownership: `game-factory-foreman` owns the `fm` pack. `game-factory-lines` currently bundles a smaller stub `fm` pack (v1.0.0, same prefix); the foreman pack (v1.3.0) is a strict superset of it (same scheme ids, same concept ids), and lines should replace the stub with this file (ADR-05, 09). The `gm` (game mechanics) pack is owned by lines; the foreman only references it.
 
 Tag style: ids are local names (`area.build`); the CURIE adds the prefix (`fm:area.build`). The concept namespace is the first dotted segment, so `fm:area.gameplay.defense` is in the Area scheme and is narrower than `fm:area.gameplay`. Tag the narrowest concept that is true; the parent is implied, and `foreman list --tag fm:area.gameplay` matches children.
 
@@ -76,6 +76,7 @@ For Operations: `succeeded failed partial aborted skipped`.
 ### Persona (`fm:persona.*`), MachineRole (`fm:role.*`), Severity, Status
 
 - Persona: `foreman designer machinist inspector analyst manager`.
+- Archetype (`fm:archetype.*`): `owner director supervisor maker inspector analyst toolmaker`. Each persona concept has its archetype as `broader`.
 - MachineRole: `orchestrator generator builder tracker visualizer gateway register format pm product` (03).
 - Severity: `low medium high critical`. Severity is also a record field; the scheme exists so reports can group by concept.
 - Status: the seven statuses, for display and for the visualizer overlay.
