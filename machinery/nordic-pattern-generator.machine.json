@@ -1,0 +1,86 @@
+{
+  "flx": {
+    "emits": [
+      "png",
+      "svg",
+      "json"
+    ],
+    "consumes": [
+      ".knit"
+    ]
+  },
+  "kind": "fm.machine",
+  "id": "nordic-pattern-generator",
+  "name": "Nordic Pattern Generator",
+  "class": "tool",
+  "role": "fm:role.generator",
+  "summary": "Deterministic 5-layer Fair Isle and cable-knit seamless tile engine with .knit DSL compiler, PNG/SVG/JSON exporters, CLI (nordic-knit), and zero-dependency web studio.",
+  "repo": {
+    "url": "https://github.com/bilGameForge/nordic-pattern-generator",
+    "visibility": "public",
+    "defaultBranch": "main"
+  },
+  "status": "active",
+  "languages": [
+    "python",
+    "javascript"
+  ],
+  "capabilities": [
+    {
+      "id": "knit-compile",
+      "summary": "Compile .knit DSL files into 5-layer Fair Isle and cable-knit pattern buffers",
+      "surface": [
+        "cli",
+        "lib"
+      ]
+    },
+    {
+      "id": "render-tile",
+      "summary": "Export PNG, SVG, and JSON pattern assets across 4 knit stitch shaders and 4 palettes",
+      "surface": [
+        "cli",
+        "file"
+      ]
+    },
+    {
+      "id": "verify-tile",
+      "summary": "Verify horizontal seamless tile edge continuity",
+      "surface": [
+        "cli"
+      ]
+    },
+    {
+      "id": "web-studio",
+      "summary": "Zero-dependency offline browser studio for live .knit preview and export",
+      "surface": [
+        "web"
+      ]
+    }
+  ],
+  "interfaces": {
+    "entry": "nordic-knit",
+    "envelope": "bare",
+    "exitCodes": "0 ok, 1 error, 2 bad usage"
+  },
+  "owners": {
+    "primary": "machinist",
+    "secondary": [
+      "designer"
+    ]
+  },
+  "health": [
+    {
+      "id": "verify",
+      "kind": "command",
+      "description": "Run pytest suite, regenerate showcase gallery, and verify horizontal seamlessness of all example tiles",
+      "check": "scripts/verify.sh",
+      "target": "exit 0",
+      "cadence": "per change"
+    }
+  ],
+  "tags": [
+    "fm:role.generator",
+    "fm:stack.python",
+    "fm:stack.web"
+  ]
+}
