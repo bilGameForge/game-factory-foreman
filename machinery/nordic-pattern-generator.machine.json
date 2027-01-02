@@ -60,7 +60,7 @@
   "interfaces": {
     "entry": "nordic-knit",
     "envelope": "bare",
-    "exitCodes": "0 ok, 1 error"
+    "exitCodes": "0 ok, 1 error, 2 bad usage"
   },
   "owners": {
     "primary": "machinist",
