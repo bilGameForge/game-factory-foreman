@@ -1,0 +1,92 @@
+{
+  "flx": {
+    "emits": [
+      "flx.event (via adapters)",
+      "flx.record (.flx/records)"
+    ],
+    "consumes": [
+      "nordic-pattern-generator seamless tiles"
+    ]
+  },
+  "kind": "fm.machine",
+  "id": "jesse-the-grey",
+  "name": "Jesse the Grey",
+  "class": "product",
+  "role": "fm:role.product",
+  "summary": "HD 16-bit Nordic side-scroller (Freyja & Torsten) with a zero-dependency Web Canvas2D runtime and Godot 4.x HD-2D sprite-slicing asset pipeline.",
+  "repo": {
+    "url": "https://github.com/bilGameForge/jesse-the-grey",
+    "visibility": "public",
+    "defaultBranch": "main"
+  },
+  "status": "active",
+  "languages": [
+    "javascript",
+    "python"
+  ],
+  "capabilities": [
+    {
+      "id": "play",
+      "summary": "Playable Web Canvas2D 4-stage side-scroller runtime and deterministic autopilot",
+      "surface": [
+        "web"
+      ]
+    },
+    {
+      "id": "slice-sheets",
+      "summary": "Bottom-center-pivoted sprite sheet slicing and manifest generation (tools/assets/slice_nordic_sheet.py)",
+      "surface": [
+        "cli",
+        "file"
+      ]
+    },
+    {
+      "id": "gemini-intake",
+      "summary": "Gemini chat zip and raw asset deduplication with mid-gray alpha-composited matching (tools/assets/gemini_intake.py)",
+      "surface": [
+        "cli",
+        "file"
+      ]
+    },
+    {
+      "id": "puddle-specs",
+      "summary": "Deterministic .xlsx/.csv/.json/.md companion attack spec generation (tools/specs/gen_puddle_specs.py)",
+      "surface": [
+        "cli",
+        "file"
+      ]
+    }
+  ],
+  "interfaces": {
+    "entry": "scripts/verify.mjs",
+    "envelope": "none",
+    "exitCodes": "0 ok, 1 failed"
+  },
+  "dependsOn": [
+    "game-factory",
+    "nordic-pattern-generator"
+  ],
+  "owners": {
+    "primary": "designer",
+    "secondary": [
+      "inspector"
+    ]
+  },
+  "health": [
+    {
+      "id": "verify",
+      "kind": "command",
+      "description": "Verify ES module imports, referenced assets under assets/art/, and node --test suite",
+      "check": "npm run verify",
+      "target": "exit 0",
+      "cadence": "per change"
+    }
+  ],
+  "tags": [
+    "fm:role.product",
+    "fm:stack.web",
+    "fm:stack.node",
+    "fm:stack.python",
+    "fm:stack.godot"
+  ]
+}
